@@ -1,0 +1,76 @@
+# @ id | topic | title | bin ; bin ; …       then:  bin number | item | why
+@ s.mhas | info | Moral hazard or adverse selection? | Moral hazard (after the contract) ; Adverse selection (before the contract)
+2 | Sick people are the first to buy extra health insurance | Hidden type, before signing
+1 | A driver speeds because the rental car is fully insured | Hidden action, after signing
+1 | A manager uses company money for private flights | Hidden action of an agent
+2 | Only owners of bad cars offer them at the average price | Hidden quality before the sale
+1 | An employee plays games when working from home | Hidden action, after signing
+2 | A firm that lowers all wages loses its best people first | Hidden characteristic: who stays is not random
+@ s.sigscr | info | Who acts: signal or screen? | Signalling (informed side) ; Screening (uninformed side) ; Neither
+1 | A start-up shows its audited accounts to investors | The informed firm reveals itself
+2 | A landlord asks for the last three pay slips | The uninformed side investigates
+2 | An insurer offers two plans with different deductibles | The choice reveals the type
+1 | A builder gives a ten-year guarantee | Expensive for a bad builder
+3 | A shop writes 9.95 instead of 10 | That is framing or psychology of prices
+1 | A student finishes a very hard course to impress employers | The informed person shows ability
+@ s.markets | moncomp | Which market structure? | Competition ; Monopolistic competition ; Oligopoly ; Monopoly
+2 | Hairdressers in a city | Many, different, easy to enter
+3 | Makers of large passenger planes | Two dominant firms
+1 | Wheat farmers | Same product, price takers
+4 | The only water network in a town | Natural monopoly
+2 | Novels | Many writers, each book is unique
+3 | Mobile networks in Switzerland | A few large, interdependent firms
+1 | Raw milk of a standard quality | Homogeneous, many small sellers
+@ s.labshift | labour | Shift or movement of labour demand? | Labour demand shifts ; Movement along labour demand
+2 | The wage of waiters rises | The wage is on the axis
+1 | Restaurant meals sell at a higher price | A higher product price raises VMPL
+1 | A new oven lets each cook make more pizzas | Technology changes MPL
+2 | More people look for work, so the wage falls | Supply shifts, demand is only moved along
+1 | There are fewer kitchen machines to work with | Supply of another input
+@ s.gdp | gdp | Which part of GDP? | Consumption (C) ; Investment (I) ; Government (G) ; Not in GDP
+1 | You buy a haircut | A service for a household
+2 | A family has a new house built | New housing is investment
+2 | A shoe maker's stock grows by 500 pairs | Inventories
+3 | The city pays for a new bus lane | Government purchase
+4 | You sell your old phone online | Second-hand
+4 | Old-age pensions are paid out | Transfer
+4 | You buy shares in a bank | Financial investment, nothing is produced
+2 | A dentist buys a new X-ray machine | Physical capital
+@ s.unemp | unemp | Which type of unemployment? | Frictional ; Structural ; Cyclical ; Seasonal
+1 | A nurse moves to Bern and picks between three hospitals | Search with skills that fit
+2 | A typesetter whose trade no longer exists | Skills do not fit
+3 | Car workers laid off in a worldwide recession | Low demand
+4 | A ski instructor in June | Time of year
+2 | Jobs are in the city, but workers cannot afford to move there | Geographic mismatch
+3 | Builders without work because nobody invests in a slump | Low demand
+@ s.m1m2 | money | M1, only in M2, or not money? | M1 ; Only in M2 ; Not money
+1 | Coins in your pocket | Currency held by the public
+1 | Your checking account | You can pay with it directly
+2 | A savings deposit | Part of M2
+3 | Your credit card | A loan, not money
+2 | A small time deposit | Part of M2
+3 | Cash in the bank's vault | Reserves, not held by the public
+2 | Shares in a money market fund | Part of M2
+@ s.policy | central | Does it slow the economy or push it? | Expansionary ; Contractionary
+2 | The central bank sells government bonds | Takes reserves out
+1 | The policy rate is cut | Borrowing gets cheaper
+2 | The required reserve ratio is raised | Banks can lend less
+1 | Quantitative easing | A very large purchase
+1 | The discount rate is lowered | Reserves are cheaper to borrow
+2 | The marginal lending rate and the deposit rate both rise | The whole corridor moves up
+@ s.slf | loanable | What happens to loanable funds? | Demand shifts right ; Supply shifts right ; Supply shifts left
+1 | Firms expect higher profits | More investment projects pay
+2 | Disposable income rises | People save more
+3 | House prices make people feel rich | More wealth, less need to save
+3 | The risk that loans are not repaid rises | Savers lend less
+1 | The government borrows for a deficit (as the slides draw it) | Adds to demand
+2 | The government runs a surplus | Public saving adds to supply
+@ s.asad | asad | Which curve moves first? | AD right ; AD left ; AS right ; AS left
+4 | Oil prices jump | Costs rise
+1 | The central bank cuts its rate | More spending
+2 | The franc becomes much stronger | Fewer exports, more imports
+3 | Money wages fall after a long recession | Lower costs
+1 | The state builds new railways | Government spending
+2 | Families fear for their jobs and save more | Expectations
+4 | Money wages rise in a boom | Higher costs
+3 | New technology raises productivity | Potential GDP rises

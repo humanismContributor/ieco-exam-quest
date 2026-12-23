@@ -1,0 +1,26 @@
+# Which source wins:  slides and class notes  >  answer keys of example exams and quizzes  >  cheat sheet
+# @ id | title | where    a: the conflict    b: what the slides support    c: what to do in the exam
+@ lender | Who gains when inflation is lower than expected? | Cheat sheet against Effects of inflation slide 6 and Money & Inflation slide 53
+a: The cheat sheet says the *borrower* benefits from lower-than-expected inflation.
+b: **The cheat sheet is wrong.** Lower than expected → the real rate is higher → the *lender* gains.
+c: Answer "the lender". Calculate the real rate: nominal − actual inflation. If you need to contest a mark, point to these two slides.
+@ cheatsheet | Four more lines in the cheat sheet that are wrong | Cheat sheet against Ch6, Ch13, Ch15 and 4 Finance slides 23–24
+a: It says firms *enter* at zero profit, calls oligopoly a form of *perfect* competition, writes the bond rate as price ÷ face value, and says a firm *fires* until VMPL = wage.
+b: Firms enter when profit is *above* zero. Oligopoly is *imperfect* competition. Yield = yearly payment ÷ price. A firm *hires* until VMPL = wage.
+c: Correct these lines before you use the sheet again. When the sheet and the slides differ, trust the slides.
+@ illegal | Are illegal goods part of GDP? | GDP slide 19 against the class note
+a: The slide says illegal goods are left out of GDP. The class note ("contrary to what the text books say!") says illegal drugs *are* included.
+b: Both come from class. The note corrects the textbook on purpose, and an example-exam key agrees with it. European statistics offices do estimate this market.
+c: Answer "included, as an estimate", unless the question asks for the *textbook* definition. To contest a mark, use the class note for "included" and slide 19 for "left out".
+@ minwage | Does a minimum wage cost jobs? | Ch15 slides 43 and 47
+a: Slide 43 shows fewer jobs and a surplus of labour. An example-exam key accepts "no change in employment".
+b: Slide 43 is the standard model. Slide 47 reports newer research that finds no job loss in the short run, which fits a very inelastic labour demand.
+c: "According to the model" → fewer jobs (slide 43). "According to recent research" → little or no change (slide 47). If it is not clear, write one sentence about both and name the model.
+@ deficit | Does a deficit move demand or supply of loanable funds? | 4 Finance slides 41–44 against a quiz key
+a: The slides add a government deficit to the *demand* for funds. A quiz key says the deficit lowers the *supply*.
+b: These are two ways to draw the same thing. In both, the real interest rate rises and private investment falls.
+c: Use the slides' version: deficit → demand shifts right, surplus → supply shifts right. If a number is asked, check whether it means total funds or private investment. To contest a mark, point to slides 41–44.
+@ slides | Two small slips in the slides themselves | Falafel example in the GDP slides; ECB target
+a: The value-added example writes 140 − 100, but the numbers in the example give 140 − 120 = 20. The ECB slides say "below 2%".
+b: The totals in the falafel example only add up with 20.
+c: *Extra, not on the slides:* since 2021 the ECB aims at a symmetric 2%. Use the slide version unless the professor said something else.

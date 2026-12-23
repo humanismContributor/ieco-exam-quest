@@ -1,0 +1,107 @@
+# @ id | topic | points | source    ? task   * one checklist point = one part of the marks   > model answer
+@ w.giffen | choice | 2 | Ch4 slides 57–60
+? The price of a basic food rises and poor families buy more of it. Explain how this can happen. Use both effects of a price change.
+* The substitution effect pushes towards *less* of the good
+* The income effect: families are poorer, and because the good is inferior they buy *more*
+* The income effect is stronger than the substitution effect (Giffen good)
+> The good became relatively dearer, so the substitution effect means buying less. But the families are now poorer in real terms. The good is inferior, so being poorer means buying more. If this income effect is stronger, the total quantity rises: a Giffen good.
+@ w.shutdown | comp | 2 | Ch6 slides 23–31
+? A swimming pool loses money every winter day, but it stays open. Give the condition under which this is right, and say what changes in the long run.
+* Open as long as revenue covers the variable cost (P > AVC)
+* Fixed cost must be paid anyway in the short run (sunk)
+* In the long run it closes if the price stays below average total cost
+> Closing saves only the variable cost. If revenue is higher than the variable cost, each day still pays part of the fixed cost, so staying open loses less. In the long run fixed costs can be avoided too, so the pool should close if P < ATC.
+@ w.monopoly | monopoly | 2 | Chapter 11 slides 35–47
+? Explain why perfect price discrimination removes the deadweight loss, but may still seem unfair.
+* The monopolist can sell to low-value buyers without cutting the price for others
+* Output rises to the efficient quantity (value = MC)
+* All of the surplus goes to the monopolist, consumers keep none
+> Each buyer pays their own maximum price. So the firm sells to everybody whose value is above marginal cost, and no useful trade is missing. But consumer surplus is zero, because the monopolist takes the whole gain.
+@ w.cartel | oligo | 2 | Ch13 slides 13–39
+? Why is it difficult for the members of a cartel to keep their agreement? Name one thing that makes it easier.
+* The price is above marginal cost, so producing more pays for a single member
+* Producing more is the dominant strategy, as in a prisoners' dilemma
+* Easier with: repeated contact, few firms, visible output, or punishment
+> Together the members earn most with low output. But for each one, an extra unit brings more than it costs as long as the others keep their promise. Everybody has this reason, so the cartel tends to break. If the firms meet again and again, cheating can be punished, which helps cooperation.
+@ w.contest | contest | 2 | Ch14 slides 4–15
+? One airline alone serves a route, but it charges a price close to average cost. Explain why with the theory of contestable markets.
+* Entry and exit are (nearly) free and costless
+* Planes can be moved or sold, so the cost is fixed but not sunk
+* A high price would attract hit-and-run entry, so the threat alone disciplines the airline
+> Rivals can fly the route tomorrow and leave again without losing money, because planes can be used elsewhere. A high price would bring them in at once. The threat keeps the price near average cost, even with a single firm.
+@ w.minwage | labour | 3 | Ch15 slides 38–48
+? Can a minimum wage create unemployment? Compare the competitive model with a monopsony, and mention what newer research says.
+* Competitive model: above equilibrium, less labour demanded and more supplied, so a surplus
+* Monopsony: a minimum wage can raise wage and employment
+* Newer research: often little or no job loss in the short run (inelastic demand)
+> In the competitive model a minimum wage above equilibrium lowers the number of jobs and raises the number of people who want one. In a monopsony the employer kept hiring and wages low, so a moderate minimum wage can raise both. Newer research finds small effects on jobs in the short run.
+@ w.lemons | info | 2 | Behavioural FS26 slides 11–17
+? A second-hand shop sells phones. Explain the information problem and give one way to solve it.
+* The seller knows the quality, the buyer does not (hidden characteristic before the sale)
+* Buyers pay only an average price, so sellers of good phones leave (adverse selection)
+* A solution: a warranty or certificate (signal), or tests by the buyer (screening)
+> Buyers cannot see the quality, so they offer an average price. That is too low for good phones, and their owners leave the market. The shop can signal quality with a one-year warranty, which would be expensive for bad phones.
+@ w.selfcontrol | info | 1 | Behavioural FS26 slides 30–31
+? Why do some people sign up for an expensive yearly gym pass although paying per visit would be cheaper? Use a term from class.
+* Inconsistency over time: they plan to exercise, but later choose instant comfort
+* The pass is a way to commit their future self
+> People are inconsistent over time. Today they want to be fit, but tomorrow the sofa wins. They buy the pass to tie their own hands, and often overestimate how much they will go.
+@ w.gdpimports | gdp | 2 | Class note on imports; GDP slide 20
+? A newspaper writes: "Imports reduce our GDP." Explain the mistake.
+* Imports are already counted in C, I or G
+* Subtracting them only corrects this, so the direct effect is zero
+* GDP measures production at home, imports are made elsewhere
+> In Y = C + I + G + X − M, consumption, investment and government spending include foreign goods. We subtract imports to take them out again. Buying a foreign car adds the same amount to C and to M, so GDP does not change directly.
+@ w.gdpwell | gdp | 2 | GDP slides 44–50
+? Name three things that matter for well-being but are missing in GDP, and say why economists still use GDP.
+* Three of: leisure, environment, unpaid work, distribution, health, fairness
+* Reason: it measures average income and production well
+* Higher GDP per head goes with better health, education and living conditions
+> GDP leaves out free time, unpaid care work and environmental damage, and it says nothing about who gets the income. Still, it is a clear measure of production and income, and countries with a higher GDP per head usually have better health care and education.
+@ w.indexing | prices | 2 | Effects of inflation slide 4
+? What does "indexing" the tax brackets mean, and what happens without it?
+* The brackets rise automatically with the price index
+* Without it, higher nominal wages push people into higher brackets although their real income is the same (fiscal drag)
+> Indexing means that the limits of the tax brackets rise with inflation. Without it, a wage rise that only follows prices puts people into a higher bracket. They pay a larger share of an unchanged real income.
+@ w.surprise | prices | 2 | Effects of inflation slide 6
+? Inflation is much *lower* than everyone expected. Who gains and who loses on existing fixed-rate loans? Explain.
+* The nominal rate was set with a higher expected inflation
+* The real rate is now higher than planned
+* Lenders gain, borrowers lose
+> The fixed nominal rate included a high expected inflation. With lower inflation, the real rate is higher than planned. The borrower pays back in more valuable money, so the lender gains and the borrower loses.
+@ w.unemptypes | unemp | 2 | Unemployment slides 15–20, 36
+? Explain the difference between frictional and structural unemployment, and give one suitable policy for each.
+* Frictional: time to find a match with skills that fit
+* Structural: skills, places or wages do not fit the jobs
+* Policies: better job information (frictional), retraining or help with moving (structural)
+> Frictional unemployment is the time people need to find a suitable job, although such jobs exist. Better job portals shorten it. Structural unemployment means that skills or places do not fit the jobs. Retraining and help with moving can reduce it.
+@ w.snb | central | 2 | 2 ECB and SNB slides 25–33
+? Inflation in Switzerland is expected to stay above 2% for the next two years. What would you expect the SNB to do, and how does it work?
+* Raise the policy rate
+* SARON and other interest rates follow, so borrowing gets dearer
+* Less spending (and a stronger franc) lower inflation
+> The SNB would raise its policy rate. SARON follows, and banks charge more for loans. Households and firms borrow and spend less, and the franc tends to get stronger, which makes imports cheaper. Both bring inflation down.
+@ w.multiplier | creation | 2 | 3 Fed slides 27–36
+? The central bank doubles the monetary base, but the quantity of money hardly grows. Give two possible reasons.
+* Banks hold more reserves (a higher desired reserve ratio)
+* People hold more cash (a higher currency drain)
+* So the money multiplier falls
+> If banks keep the new reserves instead of lending them, fewer deposits are created. The same happens if people keep more cash, because cash outside banks cannot be lent again. In both cases the multiplier falls, as after 2008.
+@ w.crowding | loanable | 2 | 4 Finance slides 43–47
+? Explain "crowding out", and say why it does not happen in the Ricardo–Barro view.
+* A deficit raises the demand for loanable funds (or lowers national saving), so the real rate rises
+* Private investment falls
+* Ricardo–Barro: people save more for future taxes, so the rate stays the same
+> The state borrows and competes with firms for savings. The real interest rate rises and private investment falls. In the Ricardo–Barro view people expect higher taxes later and save the same amount more, so the rate does not change.
+@ w.moneyshort | moneymkt | 2 | Money & Interest slides 14–28
+? The central bank raises the quantity of money once by 5%. Compare the short run with the long run.
+* Short run: people buy bonds, so the nominal interest rate falls
+* Long run: the price level rises by about 5%
+* Real GDP and the real interest rate are unchanged in the long run
+> At first people hold more money than they want. They buy bonds, bond prices rise and the interest rate falls. Over time spending raises prices. In the long run the price level is about 5% higher, while real GDP and the real interest rate are the same as before.
+@ w.gap | asad | 3 | 6 AS-AD slides 41–53
+? World demand for Swiss watches and machines falls sharply. Describe the short-run effect in the AS–AD model, the long-run adjustment, and one thing the state or the SNB could do.
+* Short run: AD shifts left, price level and real GDP fall (recessionary gap)
+* Long run: money wages fall, AS shifts right, back to potential GDP at a lower price level
+* Policy: a lower interest rate, more government spending or lower taxes shift AD right
+> Exports fall, so AD shifts left. Real GDP drops below potential and the price level falls. Without help, high unemployment slowly pushes money wages down, AS shifts right, and output returns to potential at a lower price level. The SNB could cut its rate, or the state could spend more, to bring AD back faster.

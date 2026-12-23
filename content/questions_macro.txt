@@ -1,0 +1,725 @@
+## gdp.count | What counts in GDP | GDP slides 16–22; class note on illegal goods | flag:illegal
+? Which of these adds to this year's Swiss GDP?
+= a newly built flat in Biel, bought by a family
+- a used car sold by one student to another || GDP counts what is *produced* this year. The car was counted when it was new. || c
+- the monthly state pension of a retired teacher || That is a transfer. Nothing is produced in return. || c
+- a watch made in Asia by a Swiss-owned factory || Produced abroad, so it is in that country's GDP (and partly in Swiss *GNI*). || c
+! Check three words: final, produced, within the country.
+> New housing is investment (I), produced in Switzerland this year.
+? A student earns 300 by tutoring, sells an old guitar for 200 and receives 400 from her parents. How much of this is in GDP?
+= 300
+- 900 || You added everything. Only the tutoring is newly *produced*. || c
+- 500 || The guitar is second-hand. It was counted in the year it was made. || c
+- 700 || A gift from her parents is a transfer, not production. || c
+! For each amount ask: was something new produced in return?
+> Only the tutoring is a service produced now.
+? Judge each statement.
+T A baker's flour is an intermediate good and not counted separately. || Its value is already in the price of the bread.
+T A firm's unsold new stock counts as investment. || Changes in inventories belong to I.
+F State pensions are part of government spending in GDP. || They are transfers: no good or service in return.
+F Unpaid care for one's own children is part of GDP. || It never passes through a market, although it matters for well-being.
+! Look for production that goes through a market (or is estimated by the statistics office).
+> Final goods, plus inventories, minus double counting. Transfers and unpaid work are out.
+? The class note corrects the textbook on illegal drug trading. In European GDP figures it is …
+= estimated and included
+- left out, because it is illegal || That is the older textbook rule on slide 19. The class note says the opposite. || k
+- included only if the seller pays tax || It is *estimated*, because nobody reports it. || k
+- counted as a transfer || Money is exchanged for a good, so it is not a transfer. || c
+! The class note starts with "contrary to what the text books say".
+> National accounts estimate this market. Critics say GDP includes some things it should not.
+
+## gdp.parts | C, I, G or NX? | GDP slides 20–22; class note on imports
+? Anna buys a new Italian car for 30,000. The direct effect on *Swiss* GDP is …
+= zero, because C and M rise by the same amount
+- plus 30,000, because consumption rises || Correct for C, but the same amount is taken out as an import. || c
+- minus 30,000, because imports reduce GDP || Imports are subtracted only to undo their part in C. They do not *lower* production at home. || c
+- minus 30,000, because money leaves the country || GDP measures production, not where the money goes. || c
+! Was anything produced in Switzerland?
+> M is only a correction: it removes foreign goods already counted in C, I or G.
+? Which spending belongs to *investment* (I) in national accounts?
+= a carpenter buys a new saw for the workshop
+- a carpenter buys shares in a tool company || That is a *financial* investment. Nothing new is produced. || c
+- a family buys a new sofa || Household goods are consumption (C). || c
+- a town pays its teachers || That is government spending (G). || c
+! In GDP, "investment" means new capital goods, inventories and new housing.
+> The saw is new physical capital used for production.
+? A canton raises pensions by 10 million and spends 5 million more on road repairs. Government spending G in GDP rises directly by …
+= 5 million
+- 15 million || The pension part is a transfer, not a purchase of something produced. || c
+- 10 million || You took the transfer and left out the purchase. It is the other way round. || r
+- 0 || Road repairs are services the canton buys, so they count. || c
+! Which of the two buys something that is produced now?
+> Only purchases of goods and services count. Pensions may raise C later, when people spend them.
+
+## gdp.methods | Three ways to measure GDP | GDP slides 30–43; GNI slide 17
+? A US company earns profit in its Geneva plant and sends it home. This profit is part of …
+= Swiss GDP and US GNI
+- Swiss GNI and US GDP || Reversed. GDP follows the *place* of production, GNI follows the *owner*. || c
+- Swiss GDP and Swiss GNI || It leaves the country, so it is not income of Swiss residents. || c
+- US GDP and US GNI || The production took place in Geneva. || c
+! GDP = where. GNI = whose.
+> Produced in Switzerland, earned by US residents.
+? The production approach avoids counting twice by adding up …
+= the value added at each stage
+- the sales of all firms || Then the flour is counted at the mill and again in the bread. || c
+- the wages of all workers || That is one part of the *income* approach. || c
+- final spending of households || That is one part of the *expenditure* approach. || c
+! Sales minus what the firm bought from others.
+> Value added = output − intermediate consumption.
+? Why do rich countries' GDP figures get *revised* later?
+= Better data keep arriving after the first estimate
+- The base year price level was guessed || Prices are measured. It is late data that change the picture. || k
+- Governments change the figures before elections || Independent statistics offices revise on a fixed schedule. || k
+- Inflation makes old figures wrong || Real GDP already removes inflation. || c
+! The first figure comes only weeks after the quarter ends.
+> Tax records and yearly surveys come in with a delay, so figures move for several years.
+
+## gdp.wellbeing | What GDP does not tell you | GDP slides 44–50
+? Judge each statement about GDP and well-being.
+T Two countries with equal GDP per head can have very different income distributions. || GDP per head is only an average.
+T Extra police spending because of more crime raises GDP. || It is a "regrettable": counted, but it does not make life better.
+F If people take more free time and work less, GDP rises. || Leisure has value, but GDP does not count it.
+F Volunteer work is counted at the minimum wage. || Unpaid work is not counted.
+! GDP measures market production, not happiness.
+> GDP is a good single measure of income, but it misses leisure, the environment, unpaid work and the distribution.
+? A river is polluted by a factory and then cleaned by a paid company. GDP …
+= rises, although people are not better off than before
+- stays the same, because the two cancel out || GDP does not subtract the damage. Only the paid cleaning is counted. || c
+- falls, because the environment is worse || Environmental damage is not subtracted from GDP. || c
+- is not affected, because cleaning is a regrettable || Regrettables *are* counted. That is the criticism. || c
+! Which of the two went through a market?
+> The factory output and the cleaning are both counted. The damage is not.
+? Why do countries with higher GDP per head usually also have a longer life expectancy?
+= They can afford better health care, food and housing
+- Life expectancy is part of the GDP formula || GDP only counts production. || c
+- GDP counts leisure, and leisure is healthy || Leisure is not in GDP. || c
+- They have the same income for everybody || GDP per head says nothing about equality. || c
+! GDP does not measure health, but it buys things that help.
+> That is why GDP per head is still a useful, imperfect, indicator.
+
+## prices.indexes | CPI, GDP deflator or PPI? | Cost of living slides 15–24; Inflation question
+? The price of imported coffee beans doubles. Switzerland grows no coffee. Which index reacts *directly*?
+= the CPI, but not the GDP deflator
+- the GDP deflator, but not the CPI || The deflator only contains goods *produced at home*. || c
+- both in the same way || Coffee is not Swiss production, so it is not in the deflator. || c
+- neither || Consumers buy coffee, so it is in the CPI basket. || c
+! One index asks "what do we buy?", the other "what do we produce?".
+> CPI includes imports. The GDP deflator covers domestic production only.
+? A Swiss firm raises the price of machines it sells only to other firms. Which index is *not* directly affected?
+= the CPI
+- the GDP deflator || The machines are produced in Switzerland, so they are in it. || c
+- the PPI || It measures prices between firms, exactly this case. || c
+- all three are affected || Households do not buy factory machines. || c
+! Would the machine be in a typical family's shopping basket?
+> The CPI covers only what consumers buy.
+? Over the last decades the PPI jumped up and down far more than the CPI. What does this suggest?
+= Firms absorb part of the cost changes
+- Consumers buy more when prices rise || Demand does not explain why the two indexes move differently. || c
+- The CPI is measured less often || Both are published monthly. || k
+- Producer prices do not matter for consumers || They do, but later and in a weaker form. || c
+! Firms stand between the two indexes.
+> Margins, long contracts and other costs smooth the swings before they reach the shops.
+? Judge each statement.
+T The CPI uses a fixed basket from the base period. || That makes it a Laspeyres index.
+T The GDP deflator uses the goods produced in the *current* year. || So its weights change automatically.
+F The GDP deflator includes imported phones. || Only domestic production is included.
+F If the CPI rises, every single price has risen. || It is an average. Some prices can fall.
+! Fixed or changing basket? Bought or produced?
+> CPI: bought by consumers, fixed basket. Deflator: produced at home, current basket.
+
+## prices.bias | Why the CPI overstates inflation | Cost of living slides 16–19
+? Beef becomes expensive and people switch to chicken. The CPI still counts the old amount of beef. This is …
+= substitution bias
+- the new-goods problem || Chicken is not new. People only changed their mix. || c
+- unmeasured quality change || The quality of the meat did not change. || c
+- the endowment effect || That is from behavioural economics. || c
+! The basket is fixed. Are people?
+> People avoid part of the price rise, but a fixed basket does not see it.
+? A laptop costs the same as last year but is twice as fast. If the statistics office does not adjust for this, the CPI …
+= overstates the rise in the cost of living
+- understates the rise in the cost of living || You get *more* for the same money, so the true cost of living fell. || c
+- is exactly right || The price is the same but the product is better. That is hidden in the index. || c
+- shows deflation || Without adjustment it shows no change. || c
+! What can a franc buy now compared with last year?
+> Better quality at the same price means a franc is worth more. An index that misses this is too high.
+? Pensions are tied to a CPI that overstates inflation by 0.5 points a year. Over time pensioners' real buying power …
+= rises slightly
+- falls slightly || The pension grows *faster* than the true cost of living. || n
+- stays exactly constant || It would, if the CPI were perfect. || c
+- cannot be affected by an index || The index decides how much the pension goes up. || k
+! Compare how fast the pension grows with how fast true costs grow.
+> The payment rises by more than the true cost of living.
+
+## prices.surprise | Who wins from surprise inflation? | Effects of inflation slide 6; Money & inflation slide 53 | flag:lender
+? A bank lends at a fixed 6%, expecting 3% inflation. Inflation turns out to be 1%. Who gains compared with the plan?
+= the bank, because its real return is higher
+- the borrower, because prices rose less than planned || The borrower pays a real 5% instead of the planned 3%. That is worse. || c
+- both, because low inflation is good || A surprise only *moves* wealth from one to the other. || c
+- nobody, because the rate was fixed || Fixed is the *nominal* rate. The real rate changed. || c
+! Work out the real rate that was planned and the real rate that happened.
+> Planned real rate 3%, actual 5%. Lower inflation than expected helps the lender.
+? You have a fixed-rate mortgage. Inflation is suddenly much higher than everyone expected, and wages follow. You …
+= win, because you repay in money that is worth less
+- lose, because everything costs more || Your *wage* follows prices, but the debt stays the same number of francs. || c
+- lose, because the bank raises your rate || The rate is fixed. || r
+- are not affected, because the loan was agreed before || That is exactly why you are affected: the contract cannot adjust. || c
+! Is the debt a fixed number of francs? What happens to the value of a franc?
+> The real value of the debt falls. The lender loses the same amount.
+? Lenders and borrowers all expect 4% inflation, set rates accordingly, and inflation is 4%. Then …
+= no wealth moves between them because of inflation
+- borrowers gain, because inflation is high || High is not the point. Only the *unexpected* part moves wealth. || c
+- lenders gain, because the nominal rate is high || The high nominal rate only makes up for the 4%. || c
+- lenders lose 4% || They already asked for 4% more interest. || c
+! Was there any surprise?
+> Expected inflation is already in the nominal rate.
+
+## prices.costs | The costs of inflation | Effects of inflation slides 3–5; Money & inflation slides 46–54
+? In a country with high inflation, people go to the bank several times a week to hold as little cash as possible. This is a …
+= shoe-leather cost
+- menu cost || Menu costs hit *firms* that have to change prices. || c
+- confusion cost || That is about prices being a bad measuring rod. || c
+- tax distortion || No tax bracket is involved. || c
+! Think of worn-out shoes.
+> Time and effort spent on avoiding cash.
+? Prices and Lara's salary both rise by 20%. She now pays a higher *share* of her income in tax, because the tax brackets did not change. This is …
+= bracket creep (fiscal drag)
+- shoe-leather cost || She does not try to avoid cash. || c
+- the substitution bias || That is a problem of measuring the CPI. || c
+- redistribution from lenders to borrowers || No loan is involved. || c
+! Is she richer in real terms? Then why does she pay more?
+> Her real income is the same but she slides into a higher bracket. Indexing the brackets would prevent it.
+? Judge each statement about costs of inflation.
+T Menu costs still exist with digital price tags. || Deciding on prices and annoying customers still costs something.
+T Unpredictable inflation makes long contracts risky. || So fewer are written.
+F The inflation tax is paid only by people with high incomes. || It hits everyone who holds money, and often poorer people more.
+F Hyperinflation makes money a better store of value. || It makes it a terrible one, so people get rid of it.
+! For each one ask who has to do extra work or who loses value.
+> Costs rise with the *level* and with the *unpredictability* of inflation.
+
+## unemp.types | Types of unemployment | Unemployment slides 15–20, 36
+? Coal mines close for good. The miners' skills do not fit the new jobs in software. This is …
+= structural unemployment
+- frictional unemployment || Frictional is a short search with skills that *do* fit. || c
+- cyclical unemployment || The jobs do not come back when the economy recovers. || c
+- seasonal unemployment || It does not depend on the time of year. || c
+! Would a better economy next year bring these jobs back?
+> Skills and jobs do not match: occupational immobility.
+? A graduate looks for six weeks and compares three offers. This is …
+= frictional unemployment
+- structural unemployment || The skills fit. It just takes time to choose. || c
+- cyclical unemployment || There are offers, so demand is not the problem. || c
+- not unemployment, because offers exist || Without a job, available and looking: that counts as unemployed. || k
+! The jobs are there. What is missing?
+> Matching takes time. This type exists even in a boom.
+? In a recession restaurants and factories cut staff at the same time. Which policy fits this *cyclical* unemployment?
+= the state brings forward road and rail projects
+- moving help for people in shrinking regions || That fights *structural* (geographic) unemployment. || c
+- a better online job portal || That shortens the search: *frictional* unemployment. || c
+- retraining for a declining trade || That fights *structural* unemployment. || c
+! The cause is too little demand. What raises demand?
+> Countercyclical spending raises aggregate demand when private demand is weak.
+? The natural rate of unemployment is made up of …
+= frictional and structural unemployment
+- cyclical and seasonal unemployment || Those come and go. The natural rate is what stays in the long run. || c
+- frictional and cyclical unemployment || Cyclical unemployment is the *deviation* from the natural rate. || c
+- structural unemployment only || People also need time to search, even in a perfect economy. || k
+! What is left when the economy is at full employment?
+> "Full employment" does not mean zero unemployment.
+
+## unemp.define | Who counts as unemployed? | Unemployment slides 6–12; BFS definitions
+? Who is *unemployed* in the ILO/BFS sense?
+= a woman without a job who applied last week and could start now
+- a student who does not look for work || Not looking means *inactive*, outside the labour force. || c
+- a man who works three hours a week and wants more || One hour of paid work already counts as employed. He is *under*employed. || k
+- a retired engineer || Not looking and not available: inactive. || c
+! Three conditions: no job, looking, available.
+> All three conditions are met.
+? 5,000 discouraged people stop looking for work. The unemployment rate …
+= falls, although nobody found a job
+- rises, because fewer people work || The number of people working is the same. || r
+- stays the same || They leave both the top and the bottom of the fraction. The top shrinks by a larger share. || n
+- cannot be calculated || Unemployed and labour force are both known. || k
+! They were unemployed. What are they now?
+> They become inactive. Unemployed ÷ labour force gets smaller, so the rate can look better than the reality.
+? Why is the ILO rate for Switzerland usually *higher* than the SECO rate?
+= SECO only counts people registered at a job centre
+- the ILO counts all people without a job || Then pupils and pensioners would be in it. It counts only those who search. || c
+- SECO counts part-time workers as unemployed || They are employed in both statistics. || c
+- the ILO uses the whole population as the base || Both use the labour force as the base. || c
+! Does everyone who looks for work register?
+> Many people search without registering, for example when they have no right to benefits. A survey finds them too.
+? Judge each statement.
+T The labour force is the employed plus the unemployed. || Inactive people are outside.
+T The participation rate is the labour force divided by the adult population. || It tells how many are active at all.
+F Hysteresis means unemployment falls quickly after a recession. || It means the opposite: long-term unemployed find it *harder* to return.
+F An outward shift of the Beveridge curve means better matching. || More vacancies *and* more unemployed at once means worse matching.
+! Beveridge: vacancies on one axis, unemployment on the other.
+> Good matching keeps the curve close to the origin.
+
+## unemp.sticky | Why wages stay too high | Unemployment slides 22–33
+? A call centre pays 20% more than others. Fewer people quit and more good people apply. This is the idea of …
+= efficiency wages
+- a minimum wage || The law does not force it. The firm chooses it. || c
+- collective bargaining || No union is involved. || c
+- a compensating differential || That would pay for an unpleasant job, not for better work. || c
+! Who benefits from the high wage here?
+> A higher wage can pay for itself through turnover, effort, health and quality.
+? According to critics, unions that push wages above equilibrium …
+= help insiders and hurt outsiders
+- create jobs in the same industry || A higher wage lowers the quantity of labour demanded. || c
+- lower wages in the unionised firm || Unionised workers usually earn more. || c
+- end frictional unemployment || Searching still takes time. || c
+! Insiders and outsiders.
+> Defenders answer that unions balance the market power of big employers.
+? Keynes argued that high unemployment in the 1930s came mainly from …
+= too little demand in the economy
+- too many people changing jobs || Frictional unemployment was not the main cause. || c
+- supply creating its own demand || That is *Say's law*, which he rejected for the short run. || c
+- workers' missing computer skills || Structural change of that kind came much later. || k
+! The slides call it "demand deficient".
+> Demand can stay below the level needed for full employment for a long time.
+
+## money.functions | What money does | 1 The Monetary System slides 4–8, 14–16
+? You compare the prices of three phones on a website, all in francs, without buying. Money is used as …
+= a unit of account
+- a medium of exchange || Nothing is bought yet. || c
+- a store of value || You are not keeping money for later. || c
+- a means of settling debt || There is no debt to pay. || c
+! Which function is like a measuring rod?
+> Prices in one unit make comparison easy.
+? Which statement about paying with a *credit card* is right?
+= The card is not money. It gives you a short loan
+- The card is money, because shops accept it || Shops accept it because the card company pays *them* with money. You pay later. || c
+- The card is money, because it is electronic || Checkable deposits are electronic and are money. The card is not a deposit. || c
+- The card is part of M2 but not M1 || Credit lines are in neither of them. || k
+! When is the debt finally settled, and with what?
+> You settle the debt later from your bank deposit. The deposit is money.
+? Barter is difficult mainly because it needs …
+= a double coincidence of wants
+- a central bank || Barter works without any bank. || c
+- coins made of gold || Coins are already money, not barter. || c
+- a law that sets all the prices || No law is needed for a swap. || k
+! A dentist wants bread. What if the baker's teeth are fine?
+> This is the double coincidence of wants. Money removes it.
+? Judge each statement.
+T Banknotes today are fiat money. || They are money because the law says so.
+F Fiat money can be exchanged for gold at the central bank. || That was the gold standard.
+T Checkable deposits are money because you can pay with them directly. || They are part of M1.
+F A debit card is money. || It only moves money from your account.
+! Money settles a debt. Tools that move money are not money themselves.
+> Currency and deposits are money. Cards are tools or loans.
+
+## money.banks | A bank's balance sheet | 1 The Monetary System slides 11, 15–17
+? Which of these is a *liability* of a commercial bank?
+= its customers' savings deposits
+- the loans it has given || Borrowers owe this to the bank, so it is an asset. || c
+- its account at the central bank || The bank owns it: it is part of the reserves. || c
+- government bonds it bought || Bonds are securities the bank owns. || c
+! Whom does the bank owe money?
+> Customers can ask for their deposits back, so the bank owes them.
+? On which asset does a bank normally earn the *highest* interest rate?
+= unpaid credit card balances
+- cash in the vault || Cash earns nothing. || c
+- treasury bills || Safe and liquid, so the return is low. || c
+- mortgage loans for family homes || They are secured by the house, so they earn less than credit cards. || c
+! Highest risk, highest rate.
+> Unsecured and risky loans must pay the most.
+? A customer pays 500 in cash into a checking account. On the bank's balance sheet, right away, …
+= reserves and deposits both rise by 500
+- only deposits rise by 500 || The cash is now in the vault, so the assets rise as well. || c
+- loans rise by 500 || Lending comes *after* that, if the bank decides to lend. || r
+- reserves rise and deposits fall || The customer's account goes up, not down. || c
+! A balance sheet always balances.
+> Asset: cash (reserves) +500. Liability: deposit +500.
+
+## central.corridor | The ECB's interest rate corridor | 2 ECB and SNB slides 10–20
+? A bank has spare money overnight and no other bank wants it. At the ECB it uses …
+= the deposit facility, whose rate is the floor for overnight rates
+- the marginal lending facility, whose rate is the floor || That facility is for banks that *need* money, and it is the ceiling. || c
+- the main refinancing operation, for one week || There the bank would *borrow*, not deposit. || c
+- the minimum reserve, to earn the highest rate || Reserves are a duty, not a place for extra profit. || k
+! Deposit = the bank gives money. Would it lend to others for less than the ECB pays?
+> No bank lends below the rate it gets for sure at the central bank: that is the floor.
+? Overnight market rates in the euro area will normally *not* go above …
+= the marginal lending facility rate
+- the main refinancing rate || That is in the middle of the corridor. Rates can be a bit above it. || c
+- the deposit facility rate || That is the lower limit. || c
+- the inflation target || That is a rate of price growth, not an interest rate limit. || c
+! Why would a bank pay more than the ECB asks?
+> With enough collateral every bank can borrow overnight at this rate, so nobody pays more.
+? Judge each statement about the ECB's tools.
+T Standing facilities can provide liquidity *and* absorb it. || Marginal lending provides, the deposit facility absorbs.
+T Minimum reserves must be met on average over a period. || A single day can be lower.
+F The asset purchase programme was started because inflation was too high. || It was started because inflation was too *low* for too long.
+F In a main refinancing operation the ECB buys bonds for ever. || It is a repo: the bank gets its collateral back after about a week.
+! Which tools are temporary, and which are outright purchases?
+> Refinancing = temporary loans. Purchase programmes = outright purchases.
+? In a fixed-rate tender with *full allotment* …
+= every bank gets the amount it bids, if it has enough collateral
+- every bank gets the same percentage of its bid, below 100% || That is *partial* allotment. || c
+- the highest bidder gets everything || The rate is fixed, so nobody can bid a higher one. || c
+- the ECB pays the banks to borrow || It charges the main refinancing rate. || k
+! "Full" describes how much of the bid is served.
+> The ECB has done this since 2008: price fixed, quantity open.
+
+## central.snb | How the SNB decides | 2 ECB and SNB slides 25–33
+? In class terms, the SNB sees price stability when yearly consumer price inflation is …
+= below 2%
+- exactly 0% || Zero is allowed, but it is not the definition. || k
+- exactly 2% || The definition is a range *below* 2%. || k
+- below the euro area's rate || The SNB has its own definition. || c
+! It is an upper limit.
+> CPI inflation of less than 2% a year. Lasting deflation is not price stability either.
+? The SNB's inflation forecast …
+= looks three years ahead and assumes an unchanged policy rate
+- looks one year ahead and assumes a falling policy rate || It is *conditional* on an unchanged rate, and longer because policy acts with delays. || k
+- decides the policy rate automatically || It is the main indicator, but there is no mechanical reaction. || c
+- is secret until the next meeting || It is published to explain the decision. || k
+! Monetary policy works with long delays.
+> It shows where inflation would go if the rate stayed as it is. That helps to explain the decision.
+? The franc becomes very strong and imports get cheaper. What can the SNB do that is not an interest rate decision?
+= buy foreign currency
+- sell foreign currency || Selling euros and buying francs would make the franc *stronger*. || c
+- raise government spending || That is fiscal policy, for parliament. || c
+- raise the policy rate || That is an interest rate decision, and it would attract even more money into francs. || r
+! To weaken a currency, supply more of it.
+> The SNB pays with new francs, so there are more francs in the market.
+? The SNB steers one short-term market rate to be close to its policy rate. Which one?
+= SARON
+- LIBOR || It was the target until 2019 and has been phased out. || k
+- the federal funds rate || That is the Fed's target. || c
+- the ten-year bond yield || That is a long-term rate, set in the market. || c
+! The Swiss average rate for secured overnight loans.
+> SARON replaced the Libor.
+
+## central.fed | The Fed and its tools | 1 The Monetary System slides 35–40; 3 Fed slides 3–15
+? The central bank *buys* government bonds from banks. What happens first?
+= bank reserves rise and the overnight rate falls
+- bank reserves fall and the overnight rate rises || That is what happens when it *sells* bonds. || c
+- taxes fall || Taxes are fiscal policy. || c
+- the banks' deposits at the central bank fall || The central bank pays by *adding* to these accounts. || c
+! How does the central bank pay for the bonds?
+> More reserves → more supply of overnight loans → lower rate → more lending.
+? Which measure is *contractionary* (it slows the economy)?
+= a higher required reserve ratio
+- a lower discount rate || That makes borrowing reserves cheaper: expansionary. || c
+- an open market purchase || It adds reserves: expansionary. || c
+- quantitative easing || A very large purchase: strongly expansionary. || c
+! Which one leaves banks with less to lend?
+> Banks must keep more of each deposit, so they lend less.
+? Who votes on US monetary policy in the FOMC?
+= seven governors and five Reserve Bank presidents
+- twelve governors || There are seven governors. Twelve is the total number of votes. || k
+- all twelve presidents and the finance minister || Only five presidents vote at a time, and the government has no vote. || k
+- the seven governors alone || They are the majority, but five presidents vote as well. || k
+! The total is twelve votes.
+> 7 + 5 = 12. The New York president always votes, the others rotate.
+? "Operation Twist" means the Fed …
+= swapped short-term for long-term bonds
+- cut the short-term rate below zero || Short-term rates were already at about zero. It tried another way. || k
+- lent directly to house buyers || It never lends to households. || c
+- raised reserve requirements || That would have slowed the economy. || c
+! The short end was already at zero. Which end of the yield curve was left?
+> The amount of reserves stays about the same, but long-term rates fall.
+
+## creation.limits | What makes the multiplier smaller | 3 Fed slides 16–36
+? People start to keep more of their money as cash instead of deposits. The money multiplier …
+= gets smaller
+- gets larger || Cash outside banks cannot be lent again, so the chain gets *shorter*. || c
+- stays the same, only reserves matter || Reserves are one leak. Cash (the currency drain) is the other one. || c
+- becomes zero || Banks still lend part of the deposits. || c
+! Which money can a bank lend again?
+> A larger currency drain means less money stays inside the banks.
+? After 2008 the Fed multiplied the monetary base, but the quantity of money grew much less. Why?
+= Banks wanted to hold far more reserves
+- People paid back all their loans at once || The slides give a different, single reason. || k
+- The currency drain ratio rose tenfold || The slides say it barely changed. It was the *desired reserve ratio*. || r
+- The Fed sold the bonds the next day || It kept them, and bought more. || k
+! Look at the formula: which ratio jumped after Lehman?
+> Fear raised the desired reserve ratio about tenfold, so the multiplier collapsed.
+? The central bank buys bonds for 50 million. The *monetary base* rises by …
+= 50 million
+- 50 million times the multiplier || That is the possible rise of the *quantity of money*, not of the base. || c
+- 50 million divided by the multiplier || No division is needed. The base changes one for one. || n
+- nothing, only its composition changes || The new reserves are part of the base. || c
+! Base = currency + reserves. How does the central bank pay?
+> The base rises by exactly the purchase. The multiplier then works on top of it.
+? Judge each statement.
+T A bank creates new money when it makes a loan. || The borrower gets a new deposit.
+T If a customer pays a cheque from bank A into bank B, bank A loses reserves. || Bank B gains the same amount.
+F Government bonds owned by the central bank are part of the monetary base. || The base is notes, coins and bank reserves.
+F A bank can lend out all of its reserves. || It wants to keep its desired reserves. Only the *excess* is lent.
+! Base = notes + coins + banks' accounts at the central bank.
+> Loans create deposits. Excess reserves limit how far this goes.
+
+## loanable.shift | What shifts saving and investment | 4 Finance slides 27–38
+? Share and house prices boom and families feel much richer. In the loanable funds market …
+= supply shifts left and the real interest rate rises
+- supply shifts right and the real interest rate falls || More *wealth* means less need to save. You may have thought of more *income*. || c
+- demand shifts left and the real interest rate falls || Household wealth changes *saving*, which is supply. || c
+- there is only a movement along supply || Only the real interest rate itself moves you along. Wealth shifts the curve. || c
+! If you are already rich, how much more do you need to save this year?
+> Wealth up → saving down → less supply → higher real rate.
+? Firms expect much higher profits from new technology. The result is …
+= demand shifts right, the real interest rate and investment rise
+- supply shifts right, the real interest rate falls || Firms *borrow* to invest. That is demand. || c
+- a movement down along demand || That would come from a lower interest rate. Expected profit shifts the curve. || c
+- demand shifts right, the real interest rate falls || More demand with the same supply pushes the rate *up*. || c
+! Who wants more funds, savers or firms?
+> Expected profit is the main shifter of demand for loanable funds.
+? The real interest rate falls. For firms this means …
+= a movement down along the demand curve
+- demand for loanable funds shifts right || The interest rate is on the axis. It cannot shift the curve. || c
+- demand for loanable funds shifts left || Cheaper loans make *more* projects worth it, and it is not a shift. || c
+- supply of loanable funds shifts right || Supply is about savers. And the rate does not shift curves. || c
+! Is the interest rate on the axis of this graph?
+> More projects earn more than the real rate, so firms borrow more along the same curve.
+? Which change moves the *supply* of loanable funds to the right?
+= higher disposable income
+- higher expected future income || Then people save *less* today. || c
+- higher risk that borrowers do not pay back || Lenders become careful: supply falls. || c
+- a higher real interest rate || That is a movement along the curve. || c
+! Four things shift saving. Three of them work the "wrong" way round.
+> More income today → more saving. More wealth, higher future income or more default risk → less supply.
+
+## loanable.crowding | Deficits and crowding out | 4 Finance slides 41–47; quiz Saving 2 | flag:deficit
+? The government runs a larger deficit and people do *not* save more. In the market for loanable funds …
+= the real interest rate rises and private investment falls
+- the real interest rate falls and private investment rises || That is the effect of a *surplus*. || c
+- the real interest rate rises and private investment rises || Firms react to a higher rate by borrowing *less*. || c
+- nothing changes, because the state repays later || That is the Ricardo–Barro case, which the question rules out. || r
+! The state competes with firms for the same savings.
+> The deficit crowds out private investment.
+? According to the Ricardo–Barro effect, a tax cut financed by debt …
+= makes people save it all, so the rate stays the same
+- makes people spend it all, so the rate rises || Then there *would* be an effect. Ricardo–Barro says people look ahead. || c
+- crowds out investment by the full amount || In this view nothing is crowded out. || c
+- raises expected profit, so investment rises || The effect is about private *saving*. || c
+! What do people expect the government to do later to repay its debt?
+> Private saving rises by as much as the deficit. Most economists doubt that it works fully.
+? A government *surplus* …
+= adds to saving and lowers the real rate
+- adds to saving and raises the real rate || More supply of funds pushes the rate *down*. || c
+- reduces saving, because taxes are high || National saving includes the state's own saving, which goes up. || c
+- crowds out investment || Crowding out is the effect of a *deficit*. || c
+! The state now supplies funds instead of asking for them.
+> Net taxes above spending means public saving.
+? Judge each statement for a closed economy.
+T Government saving equals net taxes minus government spending. || A deficit is negative saving.
+T In the slides, a deficit is drawn as higher *demand* for loanable funds. || One quiz draws it as lower supply. The effect on the rate is the same.
+F A deficit lowers the real interest rate because the state has more money. || It borrows, so the rate rises.
+F Crowding out means that households buy fewer goods. || It means that firms *invest* less.
+! Both ways of drawing it end with a higher rate.
+> More demand or less supply: in both pictures r rises and private investment falls.
+
+## loanable.finance | Bonds, shares and banks in trouble | 4 Finance slides 9–25
+? A company goes bankrupt. Who is paid *last*?
+= the shareholders
+- the bank with a claim on the building || Secured creditors come first. || c
+- the bondholders || They are creditors and come before the owners. || c
+- the bank and the shareholders at the same time || Creditors always come before owners. || k
+! Lender or owner?
+> Shareholders own what is left after all debts are paid, which is often nothing.
+? A bank owns assets of 90 and owes 80, but has almost no cash while many customers want their money today. The bank is …
+= illiquid but solvent
+- insolvent but liquid || It owns *more* than it owes, so it is solvent. || c
+- insolvent and illiquid || Net worth is +10, so it is not insolvent. || n
+- neither || It cannot pay today, which is a liquidity problem. || c
+! Two questions: does it own more than it owes? Can it pay *now*?
+> Net worth 90 − 80 = 10 > 0: solvent. No cash: illiquid. This is how a bank run hurts even a healthy bank.
+? The market price of an existing bond with fixed coupons rises. Its yield …
+= falls
+- rises, because the bond is more valuable || The payments are fixed. Paying *more* for them means earning a smaller percentage. || c
+- stays the same, because the coupon is fixed || The coupon in francs is fixed. The yield is coupon ÷ price. || c
+- becomes equal to the inflation rate || There is no reason for that. || k
+! Yield = fixed payment ÷ price.
+> Price up, yield down. Always the opposite direction.
+? Which statement about shares and bonds is right?
+= A share is ownership, a bond is a loan
+- A bond gives voting rights, a share does not || Common shares usually have the vote. || c
+- Both must pay a fixed amount every year || Dividends can be cut. Interest is a legal duty. || c
+- Buying shares counts as investment in GDP || It is a change of ownership, not new physical capital. || c
+! Owner or lender?
+> Owners share in the profit. Lenders have a fixed claim.
+
+## moneymkt.demand | Shift of money demand or movement? | Money & Interest slides 3–14
+? Central bank policy makes the nominal interest rate fall. For money demand this is …
+= a movement down along the curve
+- a shift of the curve to the right || People do hold more, but because of the *rate*, which is on the axis. || c
+- a shift of the curve to the left || A lower rate makes holding money *cheaper*. || c
+- no change, because money earns no interest || The rate is what you give up by holding money, so it matters. || c
+! What is on the vertical axis of the money market?
+> A lower opportunity cost: more money demanded along the same curve.
+? The economy booms and real GDP rises. In the money market, with a fixed money supply, …
+= demand shifts right and the nominal interest rate rises
+- demand shifts right and the nominal interest rate falls || With the same quantity of money, more demand makes it *scarcer*. || c
+- supply shifts right and the nominal interest rate falls || The central bank decides on supply. The question keeps it fixed. || r
+- there is a movement down along demand || Real GDP is not on the axis, so the curve shifts. || c
+! More purchases need more money. Is there more?
+> More transactions → more money demanded at every rate → R goes up.
+? More and more people pay with *credit cards*. Money demand …
+= shifts left
+- shifts right, because people spend more easily || They need less *money* in their pockets and accounts during the month. || c
+- does not change, because credit cards are money || Credit cards are not money. They replace holding it. || c
+- moves up along the curve || That needs a change in the interest rate. || c
+! With a card, how much cash do you need until payday?
+> Cards are a substitute for holding money.
+? What is the opportunity cost of holding 1,000 francs in cash?
+= the nominal interest you could earn on a bond
+- the real interest you could earn on a bond || Cash loses the real rate *and* the inflation part. Together that is the nominal rate. || c
+- the inflation rate only || That is only one part. You also miss the real return. || c
+- nothing, because cash is safe || Safe, but you give up interest. || c
+! What would the best alternative pay, in francs?
+> R = r + expected inflation.
+
+## moneymkt.adjust | How the interest rate or the price level adjusts | Money & Interest slides 18–28
+? The interest rate is *above* its equilibrium. People hold more money than they want, so they …
+= buy bonds, bond prices rise and the interest rate falls
+- sell bonds, bond prices fall and the interest rate rises || That happens when they hold *too little* money. || c
+- buy bonds, bond prices rise and the interest rate rises || Bond price and interest rate move in *opposite* directions. || c
+- ask the central bank to take the money back || People solve it in the bond market. || k
+! What do you do with money you do not want to hold?
+> More demand for bonds → higher bond price → lower yield, until people are happy with their money.
+? In the *long run*, a central bank that raises the quantity of money by 8% causes …
+= a price level about 8% higher
+- a real GDP about 8% higher || In the long run real GDP depends on workers, capital and technology. || c
+- a nominal interest rate 8% lower || That direction belongs to the *short run*. || c
+- a value of money 8% higher || The value of money is 1 ÷ price level, so it *falls*. || c
+! Money is neutral in the long run. What has to give way?
+> Real things stay as they are, only the price level changes.
+? What adjusts to bring the money market back to equilibrium?
+= the interest rate in the short run, the price level in the long run
+- the price level in the short run, the interest rate in the long run || Reversed. Prices are *slow*, the interest rate is fast. || c
+- real GDP in both cases || Real GDP is a *cause* of money demand here, not what clears this market. || c
+- the central bank's reserves in both cases || The central bank sets supply. It does not adjust by itself. || c
+! What can change within a day?
+> Bond prices change in seconds, shop prices take months.
+
+## moneymkt.theory | Quantity theory and hyperinflation | Money & Interest slides 30–45
+? Judge each statement about the quantity theory of money.
+T It explains inflation better over ten years than over one year. || Velocity can jump in single years.
+T It assumes that velocity does not depend on the quantity of money. || Then more money goes fully into prices.
+F It says that more money makes a country richer in the long run. || Only prices change in the long run.
+F In 2008–2009 it predicted inflation very well. || Velocity collapsed, so it was far off.
+! M × V = P × Y. Which parts does the theory hold constant?
+> With stable V, and Y at potential, money growth shows up as inflation.
+? "Velocity of money" means …
+= how often a franc is spent on final goods in a year
+- how fast the central bank prints money || That is money *growth*. || c
+- how fast prices rise || That is inflation. || c
+- how often money is paid in and out of an account || Transfers between accounts do not buy final goods. || c
+! V = nominal GDP ÷ quantity of money.
+> It connects the stock of money with a year of spending.
+? The cause of Germany's hyperinflation in 1923 was mainly …
+= the state paying its bills with new money
+- a boom in real GDP || Output was weak. More output would even *lower* inflation. || c
+- people wanting to hold more money || They tried to get rid of it. More money demand would lower inflation. || c
+- a fixed exchange rate || The mark's exchange rate collapsed. || k
+! What grew by billions of percent?
+> Money growth exploded and velocity rose as well, because nobody wanted to hold marks.
+
+## asad.gap | Gaps and the way back | 6 AS-AD slides 41–43 
+? Real GDP is below potential GDP. If the government does nothing, the economy returns to full employment because …
+= money wages fall and aggregate supply shifts right
+- money wages rise and aggregate supply shifts left || That closes an *inflationary* gap. || c
+- money wages fall and aggregate demand shifts right || Wages are a production *cost*. They shift supply, not demand. || c
+- potential GDP falls to the level of real GDP || Potential GDP depends on resources and technology. It is not pulled down here. || c
+! Are there too few jobs or too few workers? What does that do to wages?
+> Recessionary gap → labour surplus → lower wages → lower costs → AS right → price level down, GDP up.
+? Unemployment is unusually low and firms compete for workers. Real GDP is above potential. In the long run …
+= AS shifts left: the price level rises and real GDP falls back
+- AS shifts right: the price level falls and real GDP rises || That is the way out of a *recessionary* gap. || c
+- AD shifts left: the price level and real GDP fall || Nothing here moves demand by itself. Wages act on supply. || c
+- LRAS shifts right until it reaches real GDP || Producing above potential does not raise potential. || c
+! Firms offer higher wages. Which curve depends on wages?
+> Inflationary gap → labour shortage → higher wages → AS left.
+? An economy starts at full employment. Then exports collapse. In the short run …
+= real GDP and the price level both fall
+- real GDP falls and the price level rises || That is stagflation, which comes from AS shifting left. || c
+- only the price level falls || That is the *long-run* result, once wages have adjusted. || c
+- an inflationary gap opens || Less demand cannot push GDP above potential. || c
+! Exports are part of which curve?
+> AD shifts left along the upward-sloping short-run AS.
+
+## asad.shift | What shifts AD and AS | 6 AS-AD slides 19–35
+? The franc gets *stronger* against the euro. For Switzerland …
+= AD shifts left, because exports fall and imports rise
+- AD shifts right, because the franc buys more || It buys more *foreign* goods. That is spending on imports, not on Swiss output. || c
+- there is a movement up along AD || Only the domestic price level moves you along AD. || c
+- LRAS shifts left || Potential GDP depends on resources, not on the exchange rate. || c
+! What happens to the price of Swiss goods for a customer in Germany?
+> Swiss goods become dearer abroad, so net exports fall.
+? The Swiss price level rises while foreign prices do not change. Exports fall. In the AS–AD graph this is …
+= a movement up along the AD curve
+- a shift of AD to the left || Same effect on exports as a stronger franc, but the cause is the *price level*, which is on the axis. || c
+- a shift of AS to the left || Exports are part of demand. || c
+- a movement down along the AD curve || The price level *rises*, so you move up. || r
+! What is on the vertical axis?
+> The international price effect is one of the reasons why AD slopes down.
+? Which change shifts *both* the short-run AS curve and LRAS to the right?
+= better technology in all industries
+- lower money wages || This shifts only short-run AS. Potential GDP is the same. || c
+- a permanently lower oil price || Resource prices shift only short-run AS in this model. || c
+- a lower price level || That is a movement along AS. || c
+! Which one raises what the country can produce at full employment?
+> More capital, people, skills or technology raise potential GDP, so both curves move.
+? Households expect much higher incomes *next* year. Today …
+= AD shifts right
+- AD does not move until the income arrives || People spend part of it earlier because they expect it. || c
+- AS shifts right || Expected income is not a production cost. || c
+- there is a movement down along AD || The price level did not change. || c
+! Would you wait with the new sofa?
+> Expectations about income, inflation and profit all shift AD today.
+
+## asad.slope | Why AS slopes up and AD slopes down | 6 AS-AD slides 17–30, 38
+? In the short run the price level rises and money wages are fixed by contracts. Firms produce more because …
+= the real wage falls, so hiring is more profitable
+- the real wage rises, so people work more || Real wage = money wage ÷ price level. If P rises, it *falls*. || n
+- demand is higher at every price level || That would be a shift of AD. The question is about moving along AS. || c
+- potential GDP rises || Potential GDP does not depend on the price level. || c
+! Work out W ÷ P before and after.
+> P up, W fixed → real wage down → more jobs and output: AS slopes up.
+? Judge each statement: a higher price level reduces the quantity of real GDP demanded because …
+T … the same money buys less. || The buying-power effect cuts consumption.
+T … people need more money, which raises the interest rate. || The interest-rate effect cuts investment.
+F … potential GDP falls. || Potential GDP is about supply.
+T … home goods become dearer than foreign goods. || The international price effect cuts net exports.
+! There are three effects: on C, on I and on NX.
+> Buying power, interest rate, international prices. All three are movements along AD.
+? Why is long-run aggregate supply *vertical*?
+= Money wages fully adjust to the price level
+- Firms cannot change prices in the long run || In the long run prices are fully *flexible*. || c
+- Money wages stay fixed for ever || That would give an *upward-sloping* curve. || c
+- Demand is always equal to potential GDP || Demand can be anything. Only output returns to potential. || c
+! If all prices and wages double, what real thing changes?
+> At any price level output is potential GDP.
+
+## asad.inflation | Demand-pull, cost-push, stagflation | 6 AS-AD slides 48–56
+? Oil prices jump. In the short run the economy gets …
+= a higher price level and a lower real GDP
+- a higher price level and a higher real GDP || That comes from AD shifting right. || c
+- a lower price level and a lower real GDP || That comes from AD shifting left. || c
+- a higher price level and the same real GDP || Costs rise, so firms also produce less in the short run. || c
+! Is oil a cost for firms or spending by households?
+> AS shifts left: stagflation = recession + inflation.
+? A one-time tax cut raises the price level. What is needed for inflation to go on *year after year*?
+= the quantity of money keeps growing
+- the tax cut stays in force || A tax cut that stays the same shifts AD only once. || c
+- oil prices stay high || High but constant prices give no new push. || c
+- wages stay fixed || Fixed wages would stop the spiral. || c
+! One shift raises the price level once. Inflation means it keeps rising.
+> Only money growth can keep shifting AD to the right again and again.
+? Why was the fall of real GDP in 2008–2009 so much smaller than in 1929–1933?
+= The central bank and the government supported demand
+- There was no financial crisis in 2008 || There was one, and the shock was similar. || k
+- The money supply was cut by a quarter, as planned || That happened in the *1930s* and made it worse. || r
+- Wages fell at once || Wages were slow to fall in both cases. || k
+! Compare what the Fed did each time.
+> Large purchases, bank rescues and more government spending limited the fall of AD.
+? Judge each statement.
+T Demand-pull inflation starts with a rise in aggregate demand. || For example more money or more public spending.
+T Cost-push inflation starts with a fall in aggregate supply. || For example higher wages or oil prices.
+F In stagflation unemployment falls. || Real GDP falls, so unemployment rises.
+F Every shift of AS changes potential GDP. || Wages and oil prices shift only short-run AS.
+! Ask for each: which curve moved first?
+> Demand-pull: AD first. Cost-push: AS first.

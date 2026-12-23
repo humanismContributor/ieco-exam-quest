@@ -1,0 +1,89 @@
+# topic | front | back
+choice | Slope of the budget line | Price of X ÷ price of Y (the relative price)
+choice | Marginal rate of substitution (MRS) | How much of Y you would give up for one more X and stay equally happy. It is the slope of the indifference curve.
+choice | Condition for the best choice | MRS = relative price (tangency)
+choice | Inferior good | Income up → you buy less. Negative income elasticity.
+choice | Giffen good | Strongly inferior: the income effect beats the substitution effect, so price up → quantity up
+choice | Substitution effect | Move along the *same* indifference curve towards the good that became relatively cheaper
+costs | Implicit cost | An opportunity cost without a cash payment, such as a lost salary or lost interest
+costs | Economic profit | Revenue − explicit costs − implicit costs
+costs | Efficient scale | The quantity with the lowest average total cost. There MC = ATC.
+costs | Economies of scale | Long-run ATC falls when output grows
+costs | Diminishing marginal product | Each extra unit of an input adds less output, so MC rises
+comp | Shutdown rule (short run) | Stop producing if P < AVC
+comp | Exit rule (long run) | Leave the market if P < ATC
+comp | Best output of a price taker | P = MR = MC
+comp | Long-run price in a competitive market | Minimum of ATC, so economic profit is zero
+monopoly | Why is MR < P for a monopoly? | To sell one more, it must lower the price on *all* units (price effect)
+monopoly | How to find the monopoly price | Q where MR = MC, then go *up to the demand curve*
+monopoly | Deadweight loss | Lost gains from units that buyers value above MC but that are not made
+monopoly | Two conditions for price discrimination | Market power, and no resale between customers
+monopoly | Natural monopoly | One firm serves the market cheaper than several, because ATC keeps falling
+moncomp | Long run in monopolistic competition | P = ATC (zero profit) and P > MC (mark-up)
+moncomp | Excess capacity | Output is below the efficient scale
+moncomp | Business-stealing externality | A new firm takes customers and profit from existing firms
+oligo | Nash equilibrium | Everyone plays the best strategy given what the others do. Nobody wants to change alone.
+oligo | Dominant strategy | Best whatever the other players do
+oligo | Cartel | Firms that agree on quantity or price and act like a monopoly
+oligo | Why do cartels break down? | P > MC, so each member gains by secretly selling more
+contest | Perfectly contestable market | Entry and exit are free and costless. The threat of entry is enough.
+contest | Sunk cost | A cost you cannot get back when you leave
+contest | Limit pricing or predatory pricing? | Limit: above cost, scares off entrants. Predatory: below cost, drives rivals out.
+contest | Self-preferencing (DMA) | A gatekeeper ranks its own service better than those of rivals
+labour | VMPL | Price of the product × marginal product of labour
+labour | Hiring rule | Hire until VMPL = wage
+labour | Shifters of labour demand | Output price, technology, supply of other inputs. *Not* the wage.
+labour | Monopsony | One buyer of labour: lower wage and fewer jobs than in competition
+labour | Backward-bending supply | At high wages the income effect wins: higher wage → fewer hours
+labour | Compensating differential | Extra pay for an unpleasant feature of the job
+info | Moral hazard | Hidden *action* after the contract
+info | Adverse selection | Hidden *characteristic* before the contract
+info | Signalling | The *informed* side reveals its quality
+info | Screening | The *uninformed* side makes the other reveal information
+info | Endowment effect | You value something more because you own it
+info | Framing | The same facts in different words lead to different choices
+info | Anchoring | Judging from a familiar first number and adjusting too little
+gdp | GDP definition | Market value of all final goods and services produced within a country in a period
+gdp | GDP or GNI? | GDP: *where* it is produced. GNI: *whose* income it is.
+gdp | GDP deflator | Nominal GDP ÷ real GDP × 100
+gdp | Why subtract imports? | They are already inside C, I and G. It is only a correction.
+gdp | Where do unsold new goods go? | Investment (change in inventories)
+prices | CPI | Cost of the basket now ÷ cost in the base year × 100
+prices | Three reasons why the CPI overstates inflation | Substitution bias, new goods, unmeasured quality change
+prices | Real interest rate | Nominal rate − inflation rate
+prices | Inflation lower than expected: who wins? | The lender
+prices | Fiscal drag | Inflation pushes people into higher tax brackets although their real income is the same
+prices | Shoe-leather cost | Time and effort spent on holding less cash
+unemp | Unemployment rate | Unemployed ÷ labour force × 100
+unemp | Labour force | Employed + unemployed (without inactive people)
+unemp | Natural rate of unemployment | Frictional + structural
+unemp | Hysteresis | Long unemployment makes people harder to hire, so it lasts
+unemp | Beveridge curve | Vacancies and unemployment move in opposite directions. An outward shift = worse matching.
+money | Three functions of money | Medium of exchange, unit of account, store of value
+money | M1 | Currency held by the public + checkable deposits
+money | M2 | M1 + savings deposits + small time deposits + money market funds
+money | Bank reserves | Cash in the vault + account at the central bank
+central | ECB corridor | Floor: deposit facility. Middle: main refinancing. Ceiling: marginal lending.
+central | SNB price stability | CPI inflation below 2% a year (and no lasting deflation)
+central | SARON | Swiss average rate overnight. The SNB keeps it close to its policy rate.
+central | FOMC votes | 7 governors + 5 Reserve Bank presidents = 12
+central | Quantitative easing | The central bank creates reserves by buying securities on a large scale
+creation | Monetary base | Notes + coins + banks' deposits at the central bank
+creation | Simple money multiplier | 1 ÷ reserve ratio
+creation | Full money multiplier | (1 + C/D) ÷ (R/D + C/D)
+creation | Excess reserves | Actual reserves − desired reserves
+loanable | Net investment | Gross investment − depreciation
+loanable | Bond price and interest rate | They move in opposite directions
+loanable | What shifts saving (SLF) left? | More wealth, higher expected future income, more default risk, less disposable income
+loanable | Crowding out | A deficit raises the real rate and lowers private investment
+loanable | Ricardo–Barro effect | People save more to pay the future taxes, so the deficit has no effect on the rate
+moneymkt | Opportunity cost of holding money | The nominal interest rate
+moneymkt | What shifts money demand? | Price level, real GDP, financial technology
+moneymkt | Equation of exchange | M × V = P × Y
+moneymkt | Inflation in the long run | Money growth + velocity growth − real GDP growth
+moneymkt | Hyperinflation | Inflation above 50% a month
+asad | Why does short-run AS slope up? | Money wages are fixed: P up → real wage down → firms produce more
+asad | Recessionary gap: how does it close? | Money wages fall → AS shifts right
+asad | Inflationary gap: how does it close? | Money wages rise → AS shifts left
+asad | Multiplier | 1 ÷ (1 − MPC)
+asad | Stagflation | Real GDP falls and the price level rises (AS shifts left)

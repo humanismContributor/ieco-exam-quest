@@ -1,0 +1,683 @@
+# ## id | title | source | flags        (topic = the part of the id before the dot)
+# ?  starts a version    = right option    - wrong option || what it suggests || type
+# types: c mixed-up concept, r misread question, n calculation slip, k missing knowledge
+# T / F  statement || reason   (true/false grid)      ! hint      > explanation
+## choice.rotate | Rotate or shift the budget line | Ch4 slides 20–21
+? Lea spends her whole budget on coffee (horizontal axis) and croissants (vertical axis). Coffee gets cheaper; nothing else changes. Her budget line …
+= rotates outward and becomes flatter
+- shifts outward in parallel || A parallel shift is what an *income* change does. Here one price changed, so the slope must change. || c
+- rotates outward and becomes steeper || You saw the rotation, but the slope is price of coffee ÷ price of croissants. The top number fell, so the slope falls. || c
+- rotates inward and becomes steeper || That is the picture for a price *rise*. The question says cheaper. || r
+! Which intercept can move? With the whole budget spent on croissants, does the coffee price matter?
+> The croissant intercept stays, the coffee intercept moves out. Slope = P(coffee) ÷ P(croissants) gets smaller, so the line is flatter.
+? Tim buys books (horizontal) and films (vertical). His scholarship rises by 10% and no price changes. His budget line …
+= shifts outward in parallel
+- rotates outward around the film intercept || Rotation needs a change in *one price*. Income moves both intercepts by the same percentage. || c
+- keeps its position, but he moves along it || Moving along the line keeps spending constant. With more income he can afford new bundles. || c
+- shifts outward and becomes flatter || The slope is the price ratio. No price changed, so the slope cannot change. || c
+! What decides the slope of the budget line? Did that change?
+> Income changes both intercepts in proportion. Relative prices, and so the slope, stay the same.
+? Yoga classes are on the horizontal axis, cinema tickets on the vertical axis. Cinema tickets become more expensive. The budget line …
+= rotates inward around the yoga intercept and becomes flatter
+- rotates inward around the cinema intercept || The fixed point is on the axis of the good whose price did *not* change: yoga. || c
+- shifts inward in parallel || That would be a fall in income. Only one price changed. || c
+- rotates inward and becomes steeper || Slope = P(yoga) ÷ P(cinema). The bottom number rose, so the slope falls. || n
+! Imagine she buys only yoga. Does the cinema price change how many classes she can afford?
+> The yoga intercept stays. She can afford fewer cinema tickets, so that intercept drops and the line gets flatter.
+? The price of X doubles, the price of Y doubles, and income doubles too. The budget line …
+= does not change at all
+- shifts outward in parallel || Income doubled, but so did both prices. Income ÷ price is unchanged for each good. || r
+- shifts inward in parallel || You reacted to the prices only. Income rose just as much. || r
+- becomes steeper || The slope is a ratio of prices. When both double, the ratio is the same. || c
+! Work out the two intercepts: income ÷ price of X, and income ÷ price of Y.
+> Both intercepts and the slope are ratios. Doubling the top and the bottom changes nothing.
+
+## choice.optimum | The best affordable bundle | Ch4 slides 43–51
+? At Nora's current bundle on the budget line, she would give up 4 colas for one more pizza. In the shop, one pizza costs the same as 2 colas. She should …
+= buy more pizza and less cola
+- buy less pizza and more cola || You turned the comparison round. She values a pizza at 4 colas but pays only 2, so pizza is a bargain for her. || c
+- stay where she is, because she is on the budget line || Being on the line means affordable, not best. The best point also needs MRS = relative price. || c
+- buy more of both || On the budget line, more of both is not affordable. || c
+! Compare what she would *give up* with what she *has to* give up.
+> MRS (4) is above the relative price (2), so more pizza raises utility. She stops when the MRS has fallen to 2.
+? A consumer's best affordable bundle is where …
+= the budget line touches the highest reachable curve
+- the budget line crosses an indifference curve || At a crossing point she can slide along the line to a higher curve, so it is not the best. || c
+- the indifference curve is furthest from the origin || That bundle is preferred but not affordable. The budget limits the choice. || c
+- she spends the same amount of money on each good || Equal spending is not the rule. The rule compares the MRS with the price ratio. || c
+! "Affordable" and "highest" must hold at the same time.
+> At tangency the slope of the curve (MRS) equals the slope of the line (relative price).
+? At the optimum, the marginal rate of substitution between tea and cake equals …
+= the price of one good relative to the other
+- the consumer's income divided by the price of tea || That is an intercept of the budget line, not its slope. || c
+- the total utility from both goods || Utility tells you *which curve* you are on. The MRS is the slope of that curve. || c
+- one, because the last franc is always split equally || The MRS equals 1 only if both prices happen to be equal. || c
+! MRS is a slope. Which other slope does it have to match?
+> Tangency means the two slopes are equal: her own trade-off equals the market's trade-off.
+
+## choice.curves | Indifference curves | Ch4 slides 29–40
+? Judge each statement about ordinary indifference curves.
+T A curve further from the origin is preferred. || More of the goods is better, so higher curves give higher utility.
+F Two indifference curves of one person can cross. || Crossing breaks transitivity: the same bundle would have two utility levels.
+T They bow inward because people trade away what they have plenty of more easily. || This is the falling marginal rate of substitution.
+F Moving along one curve raises utility. || All bundles on one curve give the *same* utility.
+! Think of a curve as "all bundles that make me equally happy".
+> Higher is better, no crossing, downward sloping, bowed inward. Along a curve utility is constant.
+? Judge each statement.
+T Perfect substitutes have straight-line indifference curves. || The MRS is a fixed number, like five 10-cent coins for one 50-cent coin.
+T Perfect complements have right-angle indifference curves. || An extra left shoe alone gives no extra utility.
+F The marginal rate of substitution is the slope of the budget line. || It is the slope of the *indifference curve*. The budget line's slope is the price ratio.
+F Ordinal utility says how many times happier one bundle makes you. || Ordinal means ranking only. "How much more" would need cardinal utility.
+! Coins and shoes are the two extreme examples from class.
+> Straight lines = substitutes, right angles = complements. MRS belongs to the curve, the price ratio to the line.
+? Judge each statement about preferences.
+T If you prefer A to B and B to C, you must prefer A to C. || This is the axiom of transitivity.
+T Being able to rank any two bundles is the axiom of comparison. || Without it, preferences are not defined.
+F Indifference curves of two goods you like slope upward. || To stay equally happy with less of one good you need more of the other, so they slope down.
+F Diminishing marginal utility means total utility falls with each extra unit. || Total utility still rises. The *extra* utility gets smaller.
+! Separate "total" from "extra".
+> Transitivity and comparison make a ranking possible. Extra units add less and less, but still add.
+
+## choice.effects | Income and substitution effect | Ch4 slides 52–61; PSet 2
+? The rent of a flat falls. Mia moves along her *old* indifference curve towards more flat space, because space became relatively cheaper. This part of the change is the …
+= substitution effect
+- income effect || The income effect takes her to a *different* curve. The question says she stays on the old one. || c
+- change in tastes || Tastes are the shape of the curves. They did not change, only a price did. || c
+- wealth shift of demand || The change comes from relative prices, on the same curve. || k
+! Same curve or a new curve? That is the whole difference.
+> Along the same curve = substitution effect. Jump to another curve = income effect.
+? When Ben's income rises he buys fewer instant noodles. For Ben, instant noodles are …
+= an inferior good with negative income elasticity
+- a normal good with low income elasticity || Normal goods rise with income, even if only a little. His purchases fall. || c
+- a Giffen good || Giffen is about the reaction to the *price*. Here only income changed. || c
+- a substitute with negative cross-price elasticity || No other price changed, and substitutes have a *positive* cross-price elasticity. || c
+! What changed: his income, the noodle price, or another price?
+> Income up, quantity down = inferior. The income elasticity is below zero.
+? The price of rice rises and a very poor household buys *more* rice. Which explanation fits the theory?
+= Rice is so inferior that the income effect wins
+- Rice is a normal good and the substitution effect dominates || For a normal good both effects cut the quantity when the price rises. || c
+- Rice is inferior, and that alone is enough || Inferior is needed, but the income effect must also be *bigger* than the substitution effect. || c
+- The demand curve shifted because rice became popular || Nothing says tastes changed. The price itself caused the change. || r
+! The household is poorer now. What does an inferior good do when people feel poorer, and how strongly?
+> That is a Giffen good. The substitution effect still pushes towards less rice, but the income effect is stronger.
+? The price of a *normal* good falls. The two effects …
+= both raise the quantity bought
+- work against each other || That happens for an *inferior* good. For a normal good, feeling richer also means buying more. || c
+- both lower the quantity bought || The price fell, so the good became cheaper and buying power rose. || r
+- cancel out exactly || Nothing makes them equal. For a normal good they even point the same way. || c
+! Go step by step: cheaper compared with others → ? Richer in real terms → ?
+> Substitution: it is relatively cheaper, buy more. Income: buying power is up and the good is normal, buy more.
+
+## costs.curves | Reading cost curves | Ch5 slides 36–43
+? A bakery's marginal cost of the next loaf is 1.80 while its average total cost is 2.40. If it bakes one more loaf, average total cost will …
+= fall
+- rise, because marginal cost is rising || What matters is whether MC is *above or below* the average, not whether MC is rising. || c
+- stay the same, because fixed cost is constant || Total fixed cost is constant, but average total cost still changes with every loaf. || c
+- fall only if marginal cost also falls || MC may rise. As long as it is below 2.40 it pulls the average down. || c
+! Think of your grade average: what does a new grade below the average do?
+> A marginal value below the average pulls the average down. 1.80 < 2.40, so ATC falls.
+? Where does the marginal cost curve cross the average total cost curve?
+= at the lowest point of average total cost
+- at the lowest point of marginal cost || MC bottoms out earlier. The special point belongs to ATC. || c
+- where average fixed cost is zero || Average fixed cost gets smaller and smaller but never reaches zero. || c
+- where profit is highest || Maximum profit compares MC with marginal *revenue*, not with ATC. || c
+! Before the crossing MC pulls ATC down. After it MC pulls ATC up.
+> So the crossing is the minimum of ATC. That quantity is the efficient scale.
+? As output grows, which average cost falls *all the time*?
+= average fixed cost
+- average total cost || ATC is U-shaped: it falls first and rises later. || c
+- average variable cost || AVC rises sooner or later because of diminishing marginal product. || c
+- marginal cost || MC rises with output because each extra worker adds less. || c
+! One of them divides a number that never changes by a growing quantity.
+> AFC = fixed cost ÷ Q. The top is constant and the bottom grows, so it always falls.
+? Judge each statement.
+T In the long run there are no fixed costs. || With enough time a firm can change even its factory size.
+T The short-run ATC is never below the long-run ATC. || In the long run the firm can pick the best size for every output, so it can do at least as well.
+F Diminishing marginal product makes marginal cost fall. || Each worker adds less, so each extra unit costs *more*.
+F Efficient scale is where marginal cost is lowest. || Efficient scale is where average *total* cost is lowest.
+! Efficient scale, minimum ATC and MC = ATC are the same point.
+> Long run: everything can vary. Short run: a fixed input brings diminishing marginal product and rising MC.
+
+## costs.scale | Economies of scale | Ch5, PSet 5
+? A brewery doubles all its inputs and its output more than doubles. Its long-run average total cost …
+= falls: economies of scale
+- rises: diseconomies of scale || Output grew *more* than the inputs, so each litre became cheaper. || c
+- stays the same: constant returns || Constant returns would mean output exactly doubles. || c
+- falls: diminishing marginal product || Diminishing marginal product is a *short-run* idea with a fixed input, and it raises costs. || c
+! If output grows faster than cost, what happens to cost per unit?
+> More output per franc of input means lower long-run ATC.
+? Long-run average cost is 12 at 100 units, 9 at 200, 9 at 300 and 11 at 400. Between 300 and 400 units the firm has …
+= diseconomies of scale
+- economies of scale || Average cost goes from 9 up to 11. Economies would mean it falls. || r
+- constant returns to scale || That is the range from 200 to 300, where average cost stays at 9. || r
+- a shutdown point || Shutdown compares price with average variable cost. No price is given. || c
+! Read only the range the question asks about.
+> Average cost rises from 9 to 11, so bigger is more expensive per unit: coordination gets harder.
+? Which story is about economies of *scope*, not of scale?
+= A car maker lowers costs by building SUVs and small cars that share parts
+- A car maker lowers costs per car by building twice as many of the same car || More of the *same* product is scale. || c
+- A car maker lowers wages after moving abroad || A cheaper input has nothing to do with size or variety. || c
+- A car maker sells the same car at different prices || That is price discrimination, on the revenue side. || c
+! Scope = variety. Scale = size.
+> Different products sharing inputs lower average cost: economies of scope (Ch14 slide 10).
+
+## comp.shutdown | Produce, shut down or exit | Ch6 slides 23–31
+? A small hotel in the off-season: price per room 60, average variable cost 45, average total cost 80. In the *short run* it should …
+= stay open, because the price covers variable cost
+- close now, because it makes a loss || It does lose money, but closing loses even more: the fixed cost has to be paid anyway. || c
+- close now, because price is below average total cost || That is the *long-run* exit rule. In the short run compare the price with AVC. || c
+- stay open, because it makes an economic profit || 60 is below 80, so it makes a loss of 20 per room. The reason to stay open is different. || c
+! Fixed cost must be paid whether open or closed. Which cost can the hotel really avoid?
+> 60 > 45: each room leaves 15 towards the fixed cost. In the long run it should exit, because 60 < 80.
+? A ferry earns 900 a day. Its variable costs are 1,100 and its fixed costs 400. In the short run it should …
+= shut down, because revenue does not cover variable cost
+- keep sailing, because fixed costs are sunk || Fixed costs are sunk, true. But here even the *avoidable* costs are not covered. || c
+- shut down, because revenue does not cover total cost || Right action, wrong reason. Below total cost alone would not be enough to shut down. || c
+- keep sailing, because closing still costs 400 || Sailing loses 600 (900 − 1,500). Closing loses only 400. || n
+! Compare the loss when it sails with the loss when it stays in port.
+> Sailing: 900 − 1,500 = −600. Closed: −400. TR < VC, so shut down.
+? In the long run a competitive firm leaves the market when …
+= price is below average total cost
+- price is below average variable cost || That is the short-run shutdown rule. In the long run *all* costs can be avoided. || c
+- price is below marginal cost || Then it should produce less, not leave. || c
+- economic profit is zero || At zero economic profit the owner earns as much as elsewhere. No reason to leave. || c
+! In the long run, which costs can be avoided?
+> All costs are avoidable, so the price must cover ATC.
+? Why should a ski lift ignore the price it paid for the lift last year when deciding whether to open *today*?
+= The cost is sunk and cannot be changed now
+- The cost is a variable cost || Variable costs change with output. This one does not, which is exactly why it is ignored. || c
+- The cost is too small to matter || It may be huge. Size is not the point; whether it can be avoided is. || c
+- The cost only matters for the accountant || It matters for the long-run decision too, if the lift could be sold. || c
+! Does today's decision change that number?
+> A cost that no decision can change should not influence the decision.
+
+## comp.longrun | Entry, exit and zero profit | Ch6 slides 39–44
+? Berry farms in a competitive market earn economic profits. In the long run …
+= new farms enter, supply rises and the price falls to minimum ATC
+- farms raise the price to protect their profit || A price taker cannot set the price. || c
+- new farms enter, and the price rises because of more competition || More supply pushes the price *down*. || c
+- nothing changes, because entry is blocked || Blocked entry is a monopoly feature. Competitive markets have free entry. || c
+! Who is attracted by profit, and what does that do to market supply?
+> Entry continues until P = minimum ATC and economic profit is zero.
+? In long-run equilibrium a competitive firm earns zero economic profit. The owner …
+= earns as much as in the next best use
+- earns nothing and should leave || You are thinking of *accounting* profit. Implicit costs are already covered. || c
+- makes an accounting loss || Zero economic profit normally means a *positive* accounting profit. || c
+- could earn more by raising the price || A price taker who raises the price sells nothing. || c
+! Economic cost includes the owner's own opportunity cost.
+> Revenue covers explicit and implicit costs. That is a "normal" profit.
+? Judge each statement about a competitive firm.
+T Its marginal revenue equals the market price. || It can sell any amount at that price, so each unit adds the price.
+T Its short-run supply curve is MC above AVC. || Below AVC it shuts down.
+F It maximises profit where price equals average total cost. || That is the zero-profit point. Maximum profit is at P = MC.
+F If price is above ATC, firms leave the market. || They earn profit, so new firms *enter*.
+! For each statement ask: is this about *how much* to make, or *whether* to be in the market?
+> How much: P = MC. Whether, short run: P against AVC. Whether, long run: P against ATC.
+
+## monopoly.mrp | Marginal revenue and price | Chapter 11 slides 20–28
+? Why is a monopolist's marginal revenue lower than its price?
+= Selling more lowers the price of all units
+- Its costs rise with every extra unit it makes || That is about cost. Marginal *revenue* comes from the demand side. || c
+- It pays taxes on the last unit || Taxes are not part of this model. || k
+- It sells the last unit below cost || At the best output MR = MC, so the last unit is not sold below cost. || c
+! There is an output effect and a price effect. Which one does a price taker not have?
+> Output effect: + price of the extra unit. Price effect: − the price cut on all units sold before.
+? A monopolist's best quantity is where MR = MC, both equal to 20. The demand curve shows a price of 35 at that quantity. It charges …
+= 35
+- 20 || You read the price where MR and MC cross. That crossing only gives the *quantity*. Go up to demand. || c
+- 27.5 || There is no "meet in the middle". The price is what buyers will pay for that quantity. || c
+- more than 35, because it has no rivals || Above 35 it would sell fewer units than the best quantity. Demand still limits it. || c
+! Two steps: Q from MR = MC. Then ask the demand curve.
+> Q from MR = MC, price from demand: 35. That is above MC = 20.
+? Which line is correct for a monopoly and which for a competitive firm?
+= Monopoly: P > MR = MC. Competitive firm: P = MR = MC
+- Monopoly: P = MR > MC. Competitive firm: P > MR = MC || Swapped and mixed. Only the firm with market power has a price above MR. || c
+- Both: P = MR = MC || That ignores the monopolist's price effect. || c
+- Monopoly: P > MR > MC. Competitive firm: P = MR > MC || Every profit maximiser goes until MR = MC. || c
+! Both kinds of firm use the same rule MR = MC. What differs is how MR relates to P.
+> Same rule, different demand curve. A flat one gives P = MR, a falling one gives P > MR.
+
+## monopoly.welfare | Deadweight loss and price discrimination | Chapter 11 slides 35–47
+? What is the deadweight loss of a monopoly?
+= The value of useful units that are never made
+- The profit the monopolist earns || Profit is a *transfer* from buyers to the owner. It is not lost. || c
+- The fixed cost of building the monopoly || Fixed cost is a cost of production, not a welfare loss from pricing. || c
+- The consumer surplus that is left || That is the gain buyers still have. || c
+! Which trades would be good for both sides, but do not happen?
+> Between the monopoly quantity and the efficient quantity, value to buyers is above MC. Those trades are missing.
+? A monopolist learns every customer's exact willingness to pay and charges each one that amount. Compared with a single price …
+= output rises and consumer surplus disappears
+- output falls and the deadweight loss grows || Now it can sell to low-value buyers without cutting the price for others, so output *rises*. || c
+- output and consumer surplus both rise || Output rises, but each buyer pays the full value, so nothing is left for them. || c
+- nothing changes except the paperwork || Profit goes up and the deadweight loss goes. || k
+! Would it now serve a customer who values the good just above cost?
+> It sells to everyone whose value is above MC: efficient, but the monopolist takes all the surplus.
+? Which of these is price discrimination?
+= A museum charges students less for the same visit
+- A museum charges more for a visit with a private guide || The guided visit costs more to provide, so it is not the same product. || c
+- Two museums charge different prices || Price discrimination is *one* seller with different prices for the same good. || c
+- A museum raises its price for everyone in summer || Everyone pays the same price at that time. No groups are treated differently. || c
+! Same good, same cost, same seller, different customers.
+> The students' visit costs the museum the same as anyone else's, yet the price differs by group.
+? Judge each statement.
+T Resale between customers limits price discrimination. || Arbitrage: cheap buyers would sell to expensive buyers.
+T A patent is a barrier to entry created by the government. || It trades a temporary monopoly for more research.
+F A competitive firm can price discriminate if it knows its customers. || Without market power nobody pays more than the market price.
+F A natural monopoly has rising average total cost over the whole market. || Its ATC is *falling*, so one firm is cheapest.
+! Price discrimination needs two things: market power and no resale.
+> Market power and separated customers make discrimination possible. Falling ATC makes a natural monopoly.
+
+## moncomp.longrun | The long run with many different products | Ch12 slides 14–22
+? In long-run equilibrium, a café in monopolistic competition has …
+= P = ATC and P > MC
+- P = ATC and P = MC || That is *perfect* competition. The café's own demand curve slopes down, so P stays above MC. || c
+- P > ATC and P > MC || That is the short run with profit. Entry removes the profit. || c
+- P > ATC and P = MC || Free entry gives zero profit (P = ATC), and market power gives a mark-up (P > MC). You swapped them. || c
+! Free entry tells you about P and ATC. The downward demand tells you about P and MC.
+> Zero economic profit, but still a mark-up over marginal cost.
+? Existing bakeries in a town make economic profits and more open. For an *existing* bakery …
+= its demand curve shifts left until its profit is zero
+- its demand curve shifts right as the market grows || The town's customers are now shared among *more* bakeries. || c
+- it moves along an unchanged demand curve || New rivals change how much it sells at *every* price. That is a shift. || c
+- its marginal cost rises until profit is zero || Nothing changed in its production. The change is on the demand side. || c
+! The same customers, more places to go.
+> Entry takes customers away at every price. It stops when demand just touches ATC.
+? "Excess capacity" in monopolistic competition means that firms …
+= produce less than the efficient scale
+- have more machines than workers || It is about the output compared with the efficient scale, not about a machine count. || k
+- produce more than they can sell || They sell all they make. They just make less than the cheapest output. || c
+- produce at minimum ATC but charge more || At minimum ATC there would be no excess capacity. That is perfect competition. || c
+! Demand slopes down. Can it touch a U-shaped curve at the very bottom?
+> A falling line touches the U on its falling part, to the left of the minimum.
+? Judge each statement for a restaurant in monopolistic competition.
+T In the short run it can earn an economic profit. || Entry takes time.
+T A new restaurant gives consumers more variety, a positive externality. || This is the product-variety externality.
+F In the long run it earns an economic profit because its product is unique. || Free entry removes the profit even though products differ.
+F In the long run it charges the marginal cost. || It charges ATC, which is above MC here.
+! Long run + free entry = zero profit. Different products = mark-up.
+> It is a mix: free entry like competition, a falling demand curve like monopoly.
+
+## moncomp.ads | Advertising and brands | Ch12 slides 28–36; PSet 8
+? A chocolate maker pays a film star a huge sum. The advert says nothing about the chocolate. According to the *signalling* view, it still helps buyers because …
+= only a maker of good chocolate can earn it back
+- the star is an expert on chocolate || The content of the advert does not matter in this view. The *spending* is the message. || c
+- it makes demand less elastic, so the price falls || Less elastic demand allows a *higher* mark-up. That is the critics' point. || c
+- it lowers the marginal cost of chocolate || Adverts are a cost. They do not make production cheaper. || c
+! What does the willingness to burn money tell you about the maker's own expectations?
+> A bad product gets only one sale per customer, so the money would never come back. High spending signals quality.
+? Which argument belongs to the *critics* of advertising?
+= It creates brand loyalty and higher mark-ups
+- It tells customers about prices and new shops || That is the defenders' "information" argument. || r
+- It helps new firms win customers || Also a defenders' point: more competition. || r
+- It signals high quality || That is the signalling defence. || r
+! Critics worry about higher mark-ups.
+> Brand loyalty makes buyers care less about price, so firms can charge a bigger mark-up.
+? Which firm spends the *least* on advertising?
+= a wheat farmer
+- a perfume maker || Highly differentiated consumer goods advertise most. || c
+- a soft-drink maker || Differentiated product and strong brands: a lot of advertising. || c
+- a car maker || Also strongly differentiated. || c
+! If everyone sells exactly the same thing at the same price, what would an advert bring?
+> Wheat is homogeneous. A single farmer can sell everything at the market price anyway.
+
+## oligo.compare | Between monopoly and competition | Ch13 slides 9–22
+? Compared with a monopoly in the same market, two firms that do *not* collude will together …
+= produce more and charge a lower price
+- produce less and charge a higher price || Two firms competing push output *up*. Less output would need even more market power. || c
+- produce the same if their costs are equal || Only a working cartel copies the monopoly. Here they do not collude. || r
+- produce the competitive quantity || They stop earlier, because each still sees that its own extra output lowers the price. || c
+! Put three results on a line: monopoly, oligopoly, competition.
+> Self-interest pushes output above the monopoly level but not all the way to P = MC.
+? More and more firms join an oligopoly with similar products. The market …
+= moves towards price equal to marginal cost
+- moves towards the monopoly price || That happens when the number of firms gets *smaller* or they collude. || c
+- keeps the same price, because products are similar || Each firm becomes smaller and cares less about its effect on the price. || c
+- ends up with a higher concentration ratio || More firms share the market, so the concentration ratio falls. || c
+! What happens to one firm's influence on the price when it has many rivals?
+> The price effect fades, only the output effect stays, as in perfect competition.
+? A cartel of three cement makers agrees on low output. What does economics expect?
+= Each maker is tempted to produce more than agreed
+- Each maker is tempted to produce even less || A high price makes *extra* sales attractive. || c
+- The agreement is stable because joint profit is highest || Highest for the *group*. A single maker gains by cheating. || c
+- The price falls below marginal cost || Even without a cartel the price stays above MC in an oligopoly. || c
+! Take the view of one member: price is well above cost and the others keep their promise.
+> The cartel price is above MC, so one more unit pays for the cheater. That is why cartels tend to break.
+
+## oligo.nash | Dominant strategy and Nash equilibrium | Ch13 slides 16, 25–39
+? Two food trucks choose High or Low prices. Profits (truck A, truck B):
+| | B High | B Low |
+|---|---|---|
+| **A High** | 10, 10 | 2, 14 |
+| **A Low** | 14, 2 | 5, 5 |
+The Nash equilibrium is …
+= both Low
+- both High || Together that is best, but each could get 14 instead of 10 by changing alone. So it is not stable. || c
+- A High, B Low || A gets 2 and would rather switch to Low and get 5. || c
+- there is none || Check "both Low": switching alone gives 2 instead of 5. Nobody wants to move. || k
+! For each cell ask: would one player want to change *alone*?
+> Low is the dominant strategy for both (14 > 10 and 5 > 2). It is a prisoners' dilemma.
+? A strategy is *dominant* when it is …
+= the best choice whatever the others do
+- the best choice given what the others do now || That describes a choice in a *Nash equilibrium*. Dominant is stronger. || c
+- the choice that gives the highest joint profit || That is the cooperative (cartel) result. || c
+- the choice made by the largest firm || "Dominant firm" is something else than "dominant strategy". || c
+! "Dominant" must not depend on what the rivals choose.
+> It beats the alternatives against *every* choice of the others.
+? In the prisoners' dilemma both players confess although both would be better off silent. Why?
+= Confessing is the dominant strategy for each
+- They do not understand the payoffs || The model assumes both know all payoffs perfectly. || c
+- They are punished if they cooperate || No outside punishment. The payoffs alone create the problem. || c
+- They choose what is best for both together || That would be staying silent. || r
+! Take one prisoner. First assume the other confesses, then assume the other is silent.
+> Self-interest and the joint interest point in different directions.
+? What can help two shops keep prices high *without* any agreement?
+= They meet in the same market again and again
+- They play only once || In a one-shot game cheating has no later price. || c
+- They have many small rivals || More rivals make cooperation harder. || c
+- They cannot see each other's prices || Then cheating is hidden and cooperation breaks faster. || c
+! What makes cheating today expensive tomorrow?
+> In a repeated game cheating can be punished later, so cooperation can hold (Aumann, slide 41).
+
+## oligo.opec | OPEC and collusion | OPEC case, Ch13
+? In the past, several OPEC members pumped more than their quota. Which idea explains it best?
+= Each member gains if it alone sells more
+- Each member wants a lower world price || They want a *high* price, but would like the others to make the cuts. || c
+- The quotas were above the competitive output || Quotas were set to *limit* output. || r
+- Oil is a contestable market || Oil fields need huge sunk investments. Easy exit is not the reason. || c
+! A prisoners' dilemma with oil wells.
+> The cartel price is above marginal cost, so extra barrels pay, as long as the others keep the price up.
+? US shale oil production has grown strongly. For OPEC this means …
+= less influence on the world price
+- more influence, because demand grows || More *supply from outside* the cartel weakens it. || c
+- no change, because the US is not a member || That is exactly why it matters: outsiders do not follow the quotas. || c
+- it becomes a natural monopoly || A natural monopoly comes from falling average cost, not from rivals. || c
+! A cartel controls only its members.
+> When OPEC cuts, outsiders can fill part of the gap.
+? A sudden stop of oil from a major producer region mostly raises the price of oil because …
+= supply falls and demand is inelastic
+- demand for oil rises || Nobody needs more oil. Less is available. || c
+- the cartel becomes illegal || The law has nothing to do with a sudden shortage. || k
+- OPEC members lower their quotas to help || A lower quota would make the shortage worse. || r
+! Which curve moves? How steep is demand in the short run?
+> Supply shifts left along a steep (inelastic) short-run demand curve, so the price jumps.
+
+## contest.key | What makes a market contestable | Ch14 slides 4–8
+? Only one bus company serves a route, but any company could start tomorrow and stop again without losing money. The bus company will most likely …
+= charge about average cost, to keep rivals away
+- charge the monopoly price, because it is alone || Alone today, but rivals can come at no cost. The *threat* is enough. || c
+- charge below cost for ever || No firm does that for ever. It just avoids inviting entry. || c
+- share the route by a cartel || There is nobody to collude with. || r
+! Does the number of firms matter, or how easy it is to come and go?
+> Costless entry and exit means hit-and-run. High profit would last only until the first rival arrives.
+? Which market is the *least* contestable?
+= a railway, where tracks cannot be used for anything else
+- web design by freelancers || A laptop and skills are enough, easy in and out. || c
+- a food stand with a rented van || Rented equipment can be given back: few sunk costs. || c
+- flight service with leased planes on open routes || Leased planes can move to another route. || c
+! Look for the highest *sunk* cost.
+> Tracks are specific and cannot be sold on: a big sunk cost, so entry is risky.
+? In the long run, a perfectly contestable market with only two firms has …
+= zero economic profit
+- monopoly profit shared by two || They could not keep it. Entrants would come at once. || c
+- losses, because entry is free || Then firms would leave, also at no cost. || c
+- profit equal to the cost of entry || The cost of entry is zero by definition. || c
+! Two firms, but what stops a third?
+> Free entry and exit push the outcome to the efficient one, whatever the number of firms.
+
+## contest.sunk | Fixed, sunk and entry tricks | Ch14 slides 9–18
+? A printer costs 6,000 and can be sold again for 6,000 minus wear. The remaining rent contract cannot be cancelled. Which cost is a barrier to entry?
+= the rent contract, because it is sunk
+- the printer, because it is a fixed cost || Fixed yes, but it can be sold. You can get your money back. || c
+- both, because both are fixed || Only the part you cannot recover makes exit costly. || c
+- neither, because both are known in advance || Knowing a cost does not make it recoverable. || c
+! Which money is gone if you leave after three months?
+> Entry is risky only if the money is lost on exit. Resaleable equipment is not sunk.
+? A firm keeps its price a little *lower* than it could, but above cost, so that entering looks unattractive. This is …
+= limit pricing
+- predatory pricing || Predatory pricing is *below cost* and aims to push rivals out. || c
+- price discrimination || Everybody pays the same price here. || c
+- a cross-subsidy || A cross-subsidy uses profits of one product to cover losses on another. || c
+! Above cost or below cost?
+> Limit pricing: still profitable, but low enough to scare off entrants.
+? A supermarket sells bread below cost until the baker next door closes, then raises the price. This is …
+= predatory pricing
+- limit pricing || Limit pricing stays above cost and is aimed at firms that are not yet in the market. || c
+- normal competition on price || Selling below cost to remove a rival and raise the price later is the pattern authorities look for. || c
+- product differentiation || The bread is not made different. Only the price is used. || c
+! Look at the order: loss first, higher price later.
+> Price below cost, rival leaves, price goes up again.
+
+## contest.policy | Competition policy today | DMA article, Swiss competition law 2025 | extra
+? A search engine shows its own hotel service above better-ranked rivals. Under the EU's Digital Markets Act this is called …
+= self-preferencing
+- steering || Steering is about app developers pointing users to cheaper offers elsewhere. || c
+- bid rigging || Bid rigging is several firms coordinating their offers in a tender. || c
+- dumping || Dumping is selling abroad below cost. || k
+! It treats its own service better in the ranking.
+> A gatekeeper must rank its own and other services by the same fair rules.
+? Three road builders agree who wins which public contract. In Switzerland this is a case for …
+= the Competition Commission, as an illegal agreement
+- the National Bank, because public money is used || The SNB is responsible for monetary policy. || k
+- nobody, because public contracts are exempt || Bid rigging in public tenders is a classic cartel case. || k
+- the EU Digital Markets Act || That covers big digital gatekeepers in the EU. || c
+! Who acts against cartels in Switzerland?
+> ComCo (WEKO) investigates bid rigging and can fine the firms.
+? Why does a *leniency programme* give immunity to the first cartel member that confesses?
+= It makes members distrust each other
+- It rewards the smallest firm || Size does not matter, being first does. || k
+- It allows cartels under state control || Cartels stay illegal. || c
+- It lowers the price directly || It ends the cartel. The lower price follows from competition. || c
+! Think of the prisoners' dilemma, used by the authority.
+> Confessing becomes the attractive strategy, so cartels become unstable.
+
+## labour.hire | What shifts labour demand | Ch15 slides 14–22; PSet 9
+? The market price of apples rises. For an orchard, the demand for apple pickers …
+= shifts right, because each picker's output is worth more
+- stays put, because the wage did not change || The wage moves you *along* the curve. The product price shifts it. || c
+- shifts left, because apples are more expensive to buy || You took the buyer's view. The orchard *sells* apples. || r
+- moves along the curve to more pickers || More pickers yes, but at the same wage: that is a shift. || c
+! VMPL = P × MPL. Which part changed?
+> A higher P raises VMPL for every worker, so the whole curve shifts right.
+? The wage for call-centre workers falls. A call centre …
+= hires more workers, moving along its labour demand curve
+- hires more workers, because labour demand shifts right || The wage is on the axis of the graph. It can never shift the curve. || c
+- hires fewer workers, because workers are less motivated || That is the efficiency-wage idea, not the basic hiring rule. || c
+- hires the same number, because MPL is unchanged || MPL is unchanged, but more workers now have VMPL ≥ wage. || c
+! Is the wage a variable on the axis, or something outside the graph?
+> With a lower wage, workers with a lower VMPL are worth hiring: a movement along the curve.
+? Which event does *not* shift a firm's demand for labour?
+= a change in the wage
+- a new machine that makes workers more productive || It raises MPL and shifts the curve. || c
+- a fall in the price of the firm's product || It lowers VMPL and shifts the curve left. || c
+- more of another input, such as tools || It changes what a worker can produce, so it shifts the curve. || c
+! The question asks for the exception.
+> Output price, technology and other inputs shift the curve. The wage moves you along it.
+
+## labour.market | Minimum wage and monopsony | Ch15 slides 38–48; 24, 26 of Unemployment | flag:minwage
+? A mining town has one big employer. Compared with a competitive labour market, the wage and the number of jobs are …
+= both lower
+- lower wage, more jobs || A low wage alone suggests more hiring, but the monopsonist hires fewer people *in order to* keep the wage low. || c
+- higher wage, fewer jobs || That is the picture of a union or a minimum wage above equilibrium. || c
+- both higher || A single buyer of labour uses its power against the workers. || c
+! It is the mirror image of a monopoly: what does a single *buyer* do to quantity and price?
+> To hire one more person it must raise the wage for all, so it stops early.
+? In the *standard* competitive model with normal curves, a minimum wage above the equilibrium wage leads to …
+= fewer jobs and more people looking for work
+- no change in jobs, only higher pay || That needs a vertical (very inelastic) labour demand, as in the newer research. The question asks for the standard model. || r
+- more jobs, because work is more attractive || More people *want* to work, but firms decide on hiring. || c
+- a lower wage for skilled workers || Skilled wages are usually above the minimum already. || c
+! At the higher wage, look at both curves: how many are wanted, how many are willing?
+> Quantity demanded falls, quantity supplied rises: a surplus of labour, which is unemployment.
+? When can a minimum wage raise wages *and* employment?
+= when the employer is a monopsony
+- when labour demand is perfectly elastic || Then even a small wage rise would cost many jobs. || c
+- when it is set below the current wage || Then it is not binding and nothing happens. || c
+- never, in any model || In the monopsony model it can, as slide 48 shows. || k
+! In which market is employment too low to begin with?
+> The minimum wage removes the monopsonist's reason to keep hiring low.
+? The slides mention newer research (Card and others). What does it suggest?
+= Moderate minimum wages often cost few or no jobs
+- Minimum wages always raise unemployment at once || That is the simple textbook prediction. The new research questions it. || c
+- Minimum wages lower the pay of low-skilled workers || They raise the pay of those who keep their job. || c
+- Minimum wages only work in Switzerland || The well-known study compared two US states. || k
+! It compared New Jersey with Pennsylvania.
+> In the model this fits a very inelastic labour demand. In the long run firms may switch to more educated workers.
+
+## labour.supply | Work or leisure | Ch15 slides 24–31
+? Paula's hourly wage rises and she decides to work *fewer* hours. For her …
+= the income effect is stronger than the substitution effect
+- the substitution effect is stronger than the income effect || The substitution effect makes leisure expensive, so she would work *more*. || c
+- leisure is an inferior good || If leisure were inferior, being richer would mean *less* leisure and more work. || c
+- labour demand has shifted left || This is her own choice of hours: supply, not demand. || c
+! One effect says "leisure is expensive now", the other says "I can afford more free time".
+> She uses the higher income to buy leisure: the backward-bending part of labour supply.
+? The opportunity cost of one hour on the sofa is …
+= the wage you could have earned in that hour
+- zero, because the sofa is already paid for || You counted money spent. Opportunity cost counts what you *give up*. || c
+- the price of the sofa || That is a sunk cost. || c
+- the value of a longer life through rest || That is a benefit of resting, not its cost. || r
+! What is the best thing you give up?
+> So a higher wage makes leisure more expensive: that is the substitution effect.
+? Which change shifts the *supply* of nurses to the right?
+= more trained nurses move into the country
+- the wage of nurses rises || That is a movement along supply. || c
+- hospitals get more patients || That raises the *demand* for nurses. || c
+- wages in other care jobs rise || Then nurses leave for those jobs: supply shifts left. || c
+! Search for more people willing to work at *every* wage.
+> Immigration adds workers at every wage. Norms and other job options also shift supply.
+
+## labour.gaps | Why wages differ | Ch15 slides 62–85
+? Night-shift workers earn more than day-shift workers with the same skills. This is …
+= a compensating differential
+- human capital || Their skills are the same, says the question. || r
+- discrimination || They are paid for an unpleasant feature of the *job*, not for who they are. || c
+- the superstar effect || That needs one person serving a huge market. || c
+! What do they get paid for: skills, or something about the job?
+> The extra pay makes up for the inconvenience.
+? In the *signalling* view, employers pay graduates more because a degree …
+= shows an ability they already had
+- makes them more productive || That is the *human capital* view. || c
+- compensates them for boring lectures || That is a compensating differential. || c
+- is required by law || Not in general, and not part of the theory. || k
+! Does studying change you in this view, or reveal you?
+> High-ability people find a degree easier, so having one is believable information.
+? The best singer in the world earns millions, the best plumber does not. Why?
+= One singer can serve millions cheaply
+- Singers have more human capital || Training alone does not explain a gap of this size. || c
+- Plumbing is more pleasant work || That would be a compensating differential and would not explain millions. || c
+- Plumbers face more discrimination || Discrimination treats *equal* people differently. This is about the technology of the market. || c
+! Think about copies and streaming.
+> Everyone wants the best, and technology lets the best serve everybody: superstar markets.
+? The raw gender wage gap is 16.2%. About half of it is explained by education, job, sector and so on. The *unexplained* rest …
+= is an imperfect sign of discrimination
+- proves discrimination exactly || Unobserved factors may be missing, and the "explained" part can hide unfair barriers too. || c
+- is caused by different education || Education is in the *explained* part. || r
+- means the gap is not real || Women still earn less for comparable work. || c
+! What is left after controlling for what we can measure?
+> 16.2% × 0.482 ≈ 7.8%. The slides call it a flawed measure, but a starting point.
+
+## info.admh | Before or after the contract | Behavioural FS26 slides 8–13
+? After buying full bike-theft insurance, Tom stops locking his bike. This is …
+= moral hazard
+- adverse selection || Adverse selection happens *before* signing. Tom changed his behaviour after. || c
+- signalling || He does not try to reveal information to anybody. || c
+- the endowment effect || That is about valuing something more because you own it. || c
+! Did the problem appear before or after the contract?
+> Hidden *action* after the contract: he takes less care because the insurer pays.
+? A gym sells a cheap "eat as much as you like" plan. Mostly very hungry people sign up. This is …
+= adverse selection
+- moral hazard || Moral hazard would be people eating more *because* they have the plan. Here it is about *who* signs up. || c
+- screening || Screening is something the gym would do to find out who is who. || c
+- herd behaviour || They do not copy each other. Each knows it is a good deal for them. || c
+! Is it about who joins, or how they behave afterwards?
+> Hidden *characteristic* before the contract: the costly customers choose the plan.
+? Why might good used cars disappear from the market?
+= Buyers offer only an average price
+- Buyers know the quality better than sellers || It is the other way round: the *seller* knows. || r
+- Good cars are over-insured || That mixes in moral hazard. The problem is hidden quality before the sale. || c
+- Sellers of good cars advertise too much || A credible signal would *help* the market. || c
+! Who has the information, and what price does the other side dare to pay?
+> Akerlof's lemons: hidden quality drives the good products out.
+? Which measure fights *moral hazard*, not adverse selection?
+= a no-claims bonus for careful drivers
+- a health check before the insurance starts || That finds out the *type* of customer before the contract. || c
+- asking for references before renting out a flat || Also before the contract: hidden characteristics. || c
+- a garage certificate when selling a used car || That reveals quality before the sale. || c
+! Which one changes behaviour *during* the contract?
+> The bonus gives a reason to stay careful after signing.
+
+## info.signal | Signalling or screening | Behavioural FS26 slides 16–17
+? An insurer offers a cheap plan with a high deductible and an expensive one with none. Careful drivers pick the first. The insurer is …
+= screening
+- signalling || Signalling comes from the side that *has* the information. The insurer does not know who is careful. || c
+- creating moral hazard || A high deductible even reduces moral hazard. || c
+- framing || Framing is about wording the same choice differently. These are different plans. || c
+! Who has the information, and who takes the action?
+> The uninformed side designs the choice so that people reveal their type.
+? A maker of headphones gives a five-year warranty. To buyers this works as …
+= a signal, because a bad maker could not afford it
+- screening, because buyers learn the quality || Buyers learn it, but the *informed maker* takes the action. So it is a signal. || c
+- adverse selection, because bad headphones are sold || The warranty is a cure for that problem. || c
+- anchoring, because five is a high number || Anchoring is about judging by a first number. || c
+! A signal must be cheaper for the good type than for the bad type.
+> The informed side reveals its quality with an action the bad type would not copy.
+? Judge each statement.
+T A job applicant's degree can be a signal. || The applicant knows their ability and shows it.
+T An employer's probation period can be a form of screening. || The uninformed side finds out about the worker.
+F Signalling is done by the side with *less* information. || The informed side signals, the uninformed side screens.
+F A signal works best if everyone can send it at the same low cost. || Then it would tell you nothing.
+! Informed → signal. Uninformed → screen.
+> A signal has to be harder for the weak type, otherwise it carries no information.
+
+## info.bias | Name the bias | Behavioural FS26 slides 22–35
+? Nina would pay at most 40 for a poster. After winning exactly that poster she refuses to sell it for 60. This is …
+= the endowment effect
+- mental accounting || Mental accounting is treating money differently depending on which "pot" it comes from. || c
+- loss of rational tastes, a Giffen good || Giffen is about price and quantity, not about ownership. || c
+- herd mentality || She is not copying anyone. || c
+! What changed between the 40 and the 60? Only one thing.
+> Owning it raised her value. Giving it up feels like a loss.
+? Omar never spends his "holiday jar", but pays high interest on his credit card at the same time. This is …
+= mental accounting
+- the endowment effect || He does not overvalue an object he owns. He separates his money into pots. || c
+- anchoring || No first number is steering his judgement. || c
+- time inconsistency || He is not postponing a plan. He treats equal francs as different. || c
+! Is a franc in the jar worth more than a franc on the card?
+> A rational person would treat all francs the same and pay back the card first.
+? A treatment "saves 90 of 100" sounds better than one where "10 of 100 die". This is …
+= framing
+- availability || Availability is judging a risk by how easily examples come to mind. || c
+- representativeness || That is judging by a stereotype. || c
+- hidden information || Both sentences give the same full information. || r
+! Do the two sentences contain different facts?
+> Same facts, different words. With gains people prefer safety; with losses they take risks.
+? After seeing a plane crash on the news, Jan thinks flying is more dangerous than driving. This is …
+= the availability heuristic
+- anchoring || Anchoring starts from a familiar number or value. || c
+- persuasion || Persuasion is about attributes linked to a brand. || c
+- herd mentality || He does not follow a group. || c
+! Which rule of thumb uses how easily an example comes to mind?
+> Vivid, recent examples make a risk seem bigger than it is.
+
+## info.fair | Fairness and self-control | Behavioural FS26 slides 29–31
+? In the ultimatum game, player A offers 5 out of 100 and B says no. Both get nothing. What does this show?
+= B gives up money to punish an unfair offer
+- B does not understand that 5 is more than 0 || B understands. B cares about more than money. || c
+- B maximises own income || Then B would take any offer above zero. || c
+- A had a dominant strategy to offer 50 || With a purely selfish B, the best offer would be tiny. || c
+! What would a purely selfish B do with 5?
+> People care about fairness, not only about their own payoff. That breaks the standard model.
+? Many people choose a longer boring task tomorrow over a shorter one now, but the shorter one when both are 90 days away. This shows …
+= inconsistency over time
+- risk aversion || Nothing here is uncertain. || c
+- the endowment effect || Nothing is owned. || c
+- a dominant strategy || The preference *switches*, so nothing is always best. || c
+! Same one-day difference, different choice. What changed?
+> The wish for instant gratification is strong when the cost is today.
+? Eva has her bank move 200 to savings on payday, before she can spend it. In class terms she …
+= commits her future self to the plan
+- maximises her income || Her income is the same. || c
+- signals her ability || She is not trying to convince anyone else. || c
+- uses the representativeness heuristic || No stereotype is involved. || c
+! She does not trust herself at the end of the month.
+> People who know they are inconsistent over time look for ways to tie their own hands.

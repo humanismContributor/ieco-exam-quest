@@ -1,0 +1,252 @@
+# One block per topic.   @ id | emoji | title | area | source
+# open: the question family that opens the topic (try first, explain second)
+# lab:  graph lab id     * = key point     ! = trap     say: = read-aloud summary
+@ choice | 🍕 | Consumer choice | Micro | Ch4 Consumer Choice
+open: choice.rotate
+lab: budget
+* The **budget line** shows every bundle you can just afford. Its slope is the **relative price** (price of X ÷ price of Y).
+* **Income changes → parallel shift.** The slope stays, because relative prices did not change.
+* **One price changes → the line rotates** around the axis of the good whose price stayed the same.
+* **Indifference curves**: higher is better, they slope down, never cross, and bow inward (falling marginal rate of substitution, MRS).
+* **Best choice = tangency**: the MRS equals the relative price. No other affordable bundle reaches a higher curve.
+* **Normal good**: income up → buy more (positive income elasticity). **Inferior good**: income up → buy less.
+* A price change has two parts: the **substitution effect** (move along the same curve towards what became cheaper) and the **income effect** (move to a different curve because your buying power changed).
+* **Giffen good**: a *strongly* inferior good whose income effect beats the substitution effect, so price up → quantity up.
+! Every Giffen good is inferior, but most inferior goods are not Giffen goods.
+say: Income shifts the budget line in parallel. A price change rotates it. You choose where the line just touches the highest indifference curve.
+
+@ costs | 🏭 | Costs of production | Micro | Ch5 Costs & Supply
+open: costs.economic
+lab: firm
+* **Economic profit** = revenue − explicit costs − implicit costs. **Accounting profit** leaves out the implicit costs.
+* **Implicit costs** need no cash: the salary you gave up, the interest your savings could have earned.
+* **Diminishing marginal product**: each extra worker adds less, so marginal cost (MC) rises.
+* ATC = AFC + AVC. **AFC always falls** as output grows. ATC is U-shaped.
+* When MC is below ATC, ATC falls. When MC is above ATC, ATC rises. So **MC cuts ATC at its minimum**, the **efficient scale**.
+* In the long run all costs are variable. The short-run ATC curve is never below the long-run ATC curve.
+* **Economies of scale**: long-run ATC falls as output grows. **Diseconomies**: it rises. Flat = constant returns.
+! Accounting profit can be positive while economic profit is negative. The owner would earn more elsewhere.
+say: Economists count what you give up, not only what you pay. Marginal cost cuts average total cost at its lowest point.
+
+@ comp | 🌾 | Competitive firms | Micro | Ch6 Competitive Markets
+open: comp.shutdown
+lab: firm
+* A competitive firm is a **price taker**: P = MR = average revenue.
+* It produces where **P = MC** (as long as P covers average variable cost).
+* **Short run: shut down if P < AVC.** Fixed costs are sunk, so they do not matter for this decision.
+* If AVC < P < ATC the firm **loses money but keeps producing**: each unit still pays part of the fixed cost.
+* **Long run: exit if P < ATC**, enter if P > ATC.
+* Entry and exit push the long-run price to the **minimum of ATC**, so economic profit is zero.
+* Profit = (P − ATC) × Q.
+! "Making a loss" is not the same as "shut down". Compare the price with AVC, not with ATC.
+say: Shut down only when price is below average variable cost. Exit in the long run when price is below average total cost.
+
+@ monopoly | 👑 | Monopoly | Micro | Chapter 11 Monopoly
+open: monopoly.mrp
+lab: monopoly
+* A monopoly is the only seller of a good without close substitutes. The root cause is **barriers to entry**: a key resource, a government right (patent), a natural monopoly, or growth by takeover.
+* It faces the whole downward-sloping demand curve, so **MR < P**: selling one more means lowering the price on all units.
+* Two steps: find Q where **MR = MC**, then read the **price from the demand curve** above that Q.
+* So P > MR = MC. The monopoly makes too little: that gap is the **deadweight loss**.
+* The profit itself is a transfer from buyers to the owner. It is not the deadweight loss.
+* **Price discrimination**: same good, same cost, different prices for different customers. It needs market power and no resale (arbitrage).
+* **Perfect** price discrimination removes the deadweight loss, but also all consumer surplus.
+! Do not read the price where MR meets MC. That point gives you Q only.
+say: Marginal revenue equals marginal cost gives the quantity. The demand curve gives the price.
+
+@ moncomp | 🍽️ | Monopolistic competition | Micro | Ch12 Monopolistic Competition
+open: moncomp.longrun
+lab: moncomp
+* **Many sellers, differentiated products, free entry.** Think restaurants or novels.
+* Short run: behaves like a small monopoly (MR = MC, price from demand).
+* Profits attract entry. Each firm's **demand shifts left** until profit is zero.
+* Long run: demand just touches ATC, so **P = ATC** but still **P > MC**.
+* Two differences from perfect competition: **excess capacity** (output below efficient scale) and a **mark-up** over MC.
+* Entry brings a *product-variety* externality (good for consumers) and a *business-stealing* externality (bad for rivals).
+* **Advertising**: critics say it manipulates and makes demand less elastic. Defenders say it informs, helps new firms and can **signal quality**.
+! Zero economic profit does not mean P = MC. Here P = ATC but P is above MC.
+say: In the long run, price equals average total cost, profit is zero, and price is still above marginal cost.
+
+@ oligo | ♟️ | Oligopoly & game theory | Micro | Ch13 Oligopoly, OPEC case
+open: oligo.compare
+lab: duopoly
+* **Few sellers, interdependent**: each firm's best choice depends on the others.
+* **Collusion / cartel**: act together like a monopoly to earn the highest *joint* profit. Usually illegal.
+* Each member gains by quietly producing more, so cartels tend to break down.
+* **Nash equilibrium**: everyone plays their best strategy *given what the others do*. Nobody wants to change alone.
+* Oligopoly output is **above monopoly and below competition**. The price lies between them too.
+* **Prisoners' dilemma**: each has a **dominant strategy** (best whatever the other does), yet both end up worse off than if they cooperated.
+* Repeating the game can make cooperation work.
+* **OPEC** sets production targets to manage the oil price. Members often exceed their quotas. A study in the slides finds the OPEC+ cuts moved the price only modestly.
+! A Nash equilibrium is stable, not necessarily good. The players could both do better together.
+say: Few firms, tempted to cooperate and tempted to cheat. The result lies between monopoly and competition.
+
+@ contest | 🚪 | Contestable markets & competition policy | Micro | Ch14 Contestable Markets, DMA + Swiss competition articles
+open: contest.key
+* A market is **perfectly contestable** when entry and exit are **free and costless**. The number of firms does not matter.
+* The **threat** of hit-and-run entry keeps even a single firm at normal profit.
+* Long-run outcome: efficient scale, price equal to marginal cost, zero economic profit.
+* **Fixed costs are not a barrier if you can recover them** (sell the machine). **Sunk costs are a barrier.**
+* **Limit pricing**: keep the price low to make entry unattractive. **Predatory pricing**: price below cost to push rivals out, raise it later.
+* Policy: lower the barriers to entry, and you need less regulation.
+* **EU Digital Markets Act (DMA)**: "gatekeepers" such as Google must not favour their own services in rankings (self-preferencing) or stop apps pointing users to cheaper offers (steering).
+* **Switzerland**: the Competition Commission (ComCo/WEKO) acts against cartels and abuse of (relative) market power. Firms that report a cartel can get full or partial immunity (leniency).
+! Fixed and sunk are different words for different things. A resaleable machine is fixed but not sunk.
+say: Contestable means easy in and easy out. The threat of entry does the work.
+
+@ labour | 👷 | Labour markets | Micro | Ch15 Labour Market
+open: labour.hire
+lab: labour
+* Labour demand is **derived demand**: it comes from the demand for the product.
+* Hire until **VMPL = wage**, where VMPL = price × marginal product of labour.
+* **Wage changes → movement along** labour demand. **Output price, technology or other inputs change → shift**.
+* A higher wage has two effects on supply. Substitution effect: work more. Income effect: enjoy more leisure. If the **income effect wins, supply bends backward**.
+* **Monopsony** = one buyer of labour. It hires fewer people at a lower wage than a competitive market.
+* **Minimum wage above equilibrium**: the standard model gives fewer jobs and a surplus of labour. In a **monopsony** it can raise both wage *and* employment.
+* **Efficiency wages**: paying above equilibrium can pay off through lower turnover, more effort and better applicants.
+* Wage differences: compensating differentials, human capital, signalling, ability/effort/chance, superstars, continuous working time, discrimination.
+! The wage never shifts labour demand. It moves you along the curve.
+say: Hire until the value of the marginal product equals the wage. The wage moves you along the curve; the product price shifts it.
+
+@ info | 🧠 | Information & behavioural economics | Micro | Behavioural Economics FS26
+open: info.admh
+* **Principal–agent**: the agent acts for the principal, whose interests may differ.
+* **Adverse selection = before the contract** (hidden characteristics: lemons, high-risk insurance buyers).
+* **Moral hazard = after the contract** (hidden actions: shirking, careless driving).
+* **Signalling**: the *informed* side reveals information (a warranty, advertising, a degree).
+* **Screening**: the *uninformed* side makes the other reveal it (a choice of deductibles).
+* **Endowment effect**: you value something more because you own it. **Mental accounting**, **herd mentality**, **prospect theory** (losses hurt more than equal gains please).
+* **Framing**: people take the certain option for gains, and gamble to avoid losses.
+* **Ultimatum game**: people reject unfair offers, so fairness beats pure self-interest.
+* **Time inconsistency**: we choose instant gratification now, and good plans for later.
+* **Heuristics**: anchoring, availability, representativeness, persuasion, simulation. **Bounded rationality** and "satisficing".
+! Ask *when* the information problem happens. Before signing: adverse selection. After signing: moral hazard.
+say: Before the contract, adverse selection. After the contract, moral hazard. The informed signal, the uninformed screen.
+
+@ gdp | 📦 | GDP | Macro | GDP measuring economic activity, Chain linking, class note on imports
+open: gdp.count
+* **GDP** = market value of all *final* goods and services *produced* within a *country* in a *period*.
+* Expenditure: **Y = C + I + G + NX**. New housing and extra stock (inventories) belong to I.
+* **Transfers** (state pensions) are not in G: nothing is produced in return.
+* **Imports do not lower GDP.** They are subtracted only because they are already inside C, I or G.
+* Three methods, one answer: production (value added), expenditure, income.
+* **Nominal GDP** uses current prices. **Real GDP** uses base-year prices. **Deflator = nominal ÷ real × 100**.
+* **Chain linking** updates the price weights every year, so goods that became cheap (computers) do not get too much weight.
+* **GNI** counts income of residents wherever it is earned. GDP counts production inside the borders.
+* Not captured: leisure, a clean environment, unpaid work, the distribution of income.
+! Slide 19 says illegal goods are left out, but the class note says they *are* estimated and included. See the 🚩 page.
+say: Final goods, produced here, in this period. Consumption, investment, government, net exports.
+
+@ prices | 🛒 | Price indexes & inflation | Macro | Cost of living, Effects of inflation, Inflation question image
+open: prices.indexes
+* **CPI** = cost of a fixed basket today ÷ cost in the base year × 100. **Inflation** = % change of the index.
+* The CPI **overstates** the cost of living: substitution bias, new goods, unmeasured quality change.
+* **CPI**: what consumers buy, *including imports*, fixed basket. **GDP deflator**: what is *produced at home*, current quantities. **PPI**: what firms buy.
+* The PPI swings more than the CPI: firms absorb part of the cost changes before passing them on.
+* Compare money over time: old amount × (index now ÷ index then).
+* **Indexation** adjusts a payment automatically for inflation. Without it, **fiscal drag / bracket creep** pushes people into higher tax brackets.
+* **Real rate ≈ nominal rate − inflation.**
+* **Surprise inflation higher than expected**: borrowers win, lenders lose. **Lower than expected**: lenders win, borrowers lose.
+* Costs: **shoe-leather** (avoiding cash), **menu** (changing prices), confusion, uncertainty, tax distortion.
+! From index 125 to 130 is not 5% inflation. Divide by the starting value: 5 ÷ 125 = 4%.
+say: Lower inflation than expected helps the lender. Higher than expected helps the borrower.
+
+@ unemp | 🧑‍💼 | Unemployment | Macro | Unemployment, BFS definitions
+open: unemp.rate
+* **Labour force = employed + unemployed.** **Unemployment rate = unemployed ÷ labour force.**
+* Unemployed means: no job, available, and looking. Full-time students, carers and retired people are **inactive**.
+* **Participation rate** = labour force ÷ adult population.
+* **Frictional**: time to find a match. **Structural**: jobs and skills or places do not fit, or wages are stuck too high. **Cyclical**: too little demand in a recession. **Seasonal**: time of year.
+* **Natural rate = frictional + structural.** It does not vanish in the long run.
+* Wages above equilibrium: minimum wage, unions, efficiency wages.
+* Switzerland has two numbers: **SECO** counts people registered at a job centre, **ILO/BFS** uses a survey and is usually higher.
+* **Hysteresis**: the longer people are out of work, the harder it is to be hired again.
+* **Beveridge curve**: high vacancies go with low unemployment. An outward shift means worse matching.
+! Never divide by the whole population. Take out the inactive people first.
+say: Unemployed divided by labour force. Natural means frictional plus structural.
+
+@ money | 💵 | Money & banks | Macro | 1 The Monetary System
+open: money.m1m2
+* Money is anything generally accepted as a **means of payment** (it settles a debt).
+* Three functions: **medium of exchange**, **unit of account**, **store of value**.
+* It removes barter's problem: the **double coincidence of wants**.
+* **Fiat money** is money because the law says so. It has no intrinsic value.
+* **M1** = currency held by the public + checkable deposits. **M2** = M1 + savings deposits + small time deposits + money market funds.
+* A **credit card is not money**. It is an instant loan. A debit card is only a tool to move money.
+* Bank assets: **reserves, liquid assets, securities, loans**. Bank liabilities: **deposits**.
+* **Reserves** = cash in the vault + the bank's account at the central bank.
+* A commercial bank's goal is to maximise its owners' wealth, balancing profit against risk.
+! Moving cash into a checking account leaves M1 unchanged. Moving it into savings lowers M1, but not M2.
+say: M1 is what you can pay with now. M2 adds savings, small time deposits and money market funds.
+
+@ central | 🏦 | Central banks: ECB, SNB, Fed | Macro | 2 ECB and SNB policies, 3 Fed monetary policy
+open: central.corridor
+* **ECB**: main goal is price stability in the euro area. The **Governing Council** decides, the **Executive Board** carries it out.
+* Three ECB rates: **deposit facility = floor**, **main refinancing rate = in the middle**, **marginal lending facility = ceiling** for overnight rates.
+* **Standing facilities** are overnight and used at the banks' own initiative. They supply or absorb liquidity.
+* **Minimum reserves** 1%, met *on average* over a maintenance period. **APP** (asset purchases) was launched against too *low* inflation.
+* **SNB**: price stability = CPI inflation **below 2%** (and no lasting deflation). It decides quarterly with a **conditional 3-year inflation forecast**.
+* The SNB steers one **policy rate**, keeping **SARON** close to it. It can also act on the **foreign exchange market**.
+* **Fed**: 12 districts, a Board of Governors (7 members, 14-year terms). The **FOMC** makes policy: 7 governors + 5 bank presidents vote.
+* Fed tools: required reserve ratio, **discount rate**, **open market operations**. In a crisis: quantitative easing, credit easing, Operation Twist.
+! Buying securities puts reserves *into* banks and lowers interest rates. Selling takes them out.
+say: Deposit facility is the floor, marginal lending is the ceiling. Central bank buys, rates fall.
+
+@ creation | 🔁 | How banks create money | Macro | 3 Fed monetary policy, slides 13–36
+open: creation.excess
+lab: multiplier
+* When a bank makes a loan, it creates a **new deposit**, which is new money.
+* **Desired reserves** = desired ratio × deposits. **Excess reserves** = actual − desired. Banks can lend the excess.
+* **Monetary base (MB)** = notes + coins + banks' deposits at the central bank.
+* Simple multiplier (no cash leaks out): **1 ÷ reserve ratio**.
+* Full multiplier: **(1 + C/D) ÷ (R/D + C/D)**, where C/D is the currency drain and R/D the desired reserve ratio.
+* **More currency drain or higher desired reserves → smaller multiplier.**
+* An open market purchase raises the base by exactly its amount. The quantity of money rises by a multiple.
+* 2008: the Fed multiplied the base, but banks' desired reserve ratio rose about tenfold, so the multiplier collapsed.
+! A deposit of 1,000 with a 10% ratio lets this *one* bank lend 900, not 10,000. The 10,000 is for the whole system.
+say: One bank lends its excess reserves. The whole system multiplies them.
+
+@ loanable | 🏗️ | Saving, investment & loanable funds | Macro | 4 Finance, Saving and Investment
+open: loanable.shift
+lab: loanable
+* **Net investment = gross investment − depreciation** = the change in the capital stock.
+* **Saving** adds to wealth. Financial capital is the *funds* used to buy physical capital.
+* **Interest rate and asset price move in opposite directions.** Yield = yearly payment ÷ price.
+* **Demand** for loanable funds (DLF): investment, government deficit, lending abroad. Shifts with **expected profit**.
+* **Supply** (SLF): private saving, government surplus, borrowing from abroad. Shifts right with more **disposable income**, or *less* wealth, expected future income or default risk.
+* The **real interest rate** never shifts these curves. It moves you along them.
+* **Deficit** → real rate rises → private investment falls = **crowding out**. A surplus does the reverse.
+* **Ricardo–Barro**: people save more to pay the future taxes, so the rate does not change and nothing is crowded out.
+* **Insolvent**: owes more than it owns. **Illiquid**: solvent, but short of cash right now.
+! *More* wealth means *less* saving today, so the supply of loanable funds falls.
+say: A deficit raises the real rate and crowds out investment, unless people save the difference.
+
+@ moneymkt | 📈 | Money, interest & inflation | Macro | Money, Interest and Inflation
+open: moneymkt.demand
+lab: moneymkt
+* The cost of holding money is the **nominal interest rate** R = real rate + expected inflation.
+* **R changes → movement along** money demand. **Price level, real GDP or financial technology → shift.**
+* Short run: the **interest rate** clears the money market. More money → R falls.
+* Too much money → people buy bonds → bond prices rise → R falls.
+* Long run: the **price level** adjusts. Value of money = 1 ÷ P.
+* **Equation of exchange: M × V = P × Y.** In growth rates: money + velocity = inflation + real GDP growth.
+* **Quantity theory**: with stable V, and Y at potential, 10% more money means 10% higher prices. Good over years, poor from year to year.
+* **Hyperinflation**: above 50% *a month*. Cause: very rapid money growth.
+* **Inflation tax**: falls on people who hold money.
+! Short run: more money lowers the interest rate. Long run: more money raises the price level.
+say: Money times velocity equals price level times real GDP.
+
+@ asad | 🌍 | Aggregate supply & demand | Macro | 6 Aggregate Supply and Demand
+open: asad.gap
+lab: asad
+* **AD = C + I + G + NX.** It slopes down because a higher price level cuts buying power, raises the real interest rate and makes our goods dearer than foreign goods.
+* **AD shifts** with expectations, fiscal and monetary policy, the exchange rate and foreign income.
+* **AS slopes up** in the short run because the **money wage is fixed**: P up → real wage down → firms hire and produce more.
+* **AS shifts** with potential GDP, the money wage and resource prices. Only **potential GDP** also moves LRAS.
+* Real wage = money wage × 100 ÷ price level. Output gap = real GDP ÷ potential GDP − 1.
+* **Recessionary gap** → money wages fall → AS shifts **right**. **Inflationary gap** → money wages rise → AS shifts **left**.
+* **Multiplier = 1 ÷ (1 − MPC).**
+* **Demand-pull**: starts with AD up. **Cost-push**: starts with AS down. Only money growth can keep inflation going.
+* **Stagflation**: falling real GDP *and* a rising price level (AS shifts left).
+! The price level never shifts AD or AS. It moves you along both.
+say: In a recessionary gap wages fall and supply shifts right. In an inflationary gap wages rise and supply shifts left.
