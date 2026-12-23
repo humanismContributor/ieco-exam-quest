@@ -2,7 +2,9 @@
 
 A learning game for the economics module IECO (BFH). It is separate from IMBE Exam Quest.
 
-## Start
+**Play online: https://ieco-exam-prep.streamlit.app**
+
+## Start on your computer
 
 Open PowerShell in this folder. The first line is needed only once.
 
@@ -33,11 +35,9 @@ Then open http://localhost:8501. Press Ctrl+C in PowerShell to stop.
 
 Slides and class notes, then answer keys of quizzes and example exams, then the cheat sheet. The 🚩 page lists every conflict.
 
-## Put it online
+## The online version
 
-1. Sign in at [share.streamlit.io](https://share.streamlit.io) with GitHub.
-2. **Create app → Deploy a public app from GitHub**: repository `ieco-exam-quest`, branch `main`, main file `app.py`.
-3. Click **Deploy**. Later pushes to `main` update the app.
+It runs on Streamlit Community Cloud with Python 3.12. Every push to `main` updates it.
 
 ## Change or add content
 

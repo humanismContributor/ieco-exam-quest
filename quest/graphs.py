@@ -27,11 +27,15 @@ def chart(fig, mode="light", before=None, height=380):
     C = PAL[mode]
     (x0, x1), (y0, y1) = fig["xd"], fig["yd"]
     one = len(fig["lines"]) == 1                                 # a single curve is named by the axis title
-    room = 0.02                                                  # space on the right for the curve names
+    room, need = 0.02, []                                        # space on the right for the curve names
     for l in fig["lines"]:
         end = max([x for x, y in l["pts"] if y0 <= y <= y1 and x0 <= x <= x1], default=x0)
         room = max(room, (end - x0) / (x1 - x0) + .03 + len(l["name"]) * .0195 - 1) if not one else room
-    X = alt.X("x:Q", title=fig["x"], scale=alt.Scale(domain=[x0, x1 + (x1 - x0) * room], nice=False),
+        if not one:                                              # narrow window: the space that the name needs in pixels
+            need.append(f"{x0} + {end - x0} * width / max(width - {len(l['name']) * 6.3 + 10:.0f}, 60)")
+    right = x1 + (x1 - x0) * room
+    dom = dict(domainMin=x0, domainMax=alt.ExprRef(f"max({', '.join([str(right), *need])})")) if need else dict(domain=[x0, right])
+    X = alt.X("x:Q", title=fig["x"], scale=alt.Scale(**dom, nice=False),
               axis=alt.Axis(values=ticks(x0, x1), grid=True, gridColor=C["grid"], domainColor=C["axis"], tickColor=C["axis"], labelColor=C["soft"], titleColor=C["soft"], format=",~f"))
     Y = alt.Y("y:Q", title=fig["y"], scale=alt.Scale(domain=[y0, y1], nice=False),
               axis=alt.Axis(values=ticks(y0, y1), grid=True, gridColor=C["grid"], domainColor=C["axis"], tickColor=C["axis"], labelColor=C["soft"], titleColor=C["soft"], format=",~f"))
